@@ -327,6 +327,7 @@ def main(args):
         )
         walker = ParseTreeWalker()
         walker.walk(t=parse_tree, listener=my_listener)
+        print(my_listener.token_stream_rewriter.getText("test.java", 0, 100))
 
         with open(args.file, mode='w', newline='') as f:
             f.write(my_listener.token_stream_rewriter.getDefaultText().replace("\r", ""))
