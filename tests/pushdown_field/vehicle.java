@@ -1,13 +1,26 @@
 package pushdown_field_test_vehicle;
 class Vehicle {
-  protected String brand = "Ford";  
+    protected String brand;
+     
   protected String owner = "Ali";      // Vehicle attribute
   public void honk() {                    // Vehicle method
     System.out.println("Tuut, tuut!");
   }
 }
 
-class Car extends Vehicle {
+class FourWheel extends Vehicle{
+    protected string color;
+  protected int weight = 30;
+
+  public void printName(){
+    System.out.println("four wheel");
+  }
+}
+
+class Car extends FourWheel {
+    Car() { color = "red"; }
+    
+     
   private String modelName = "Mustang";    // Car attribute
   public static void main(String[] args) {
 
@@ -23,18 +36,19 @@ class Car extends Vehicle {
 
 }
 
-class Truck extends Vehicle {
+class bicycle extends Vehicle {
     private String modelName = "Mustang";    // Car attribute
     private String owner = "shams";
+    protected string color = "red";
   public static void main(String[] args) {
 
     // Create a myCar object
-    Truck myCar = new Truck();
+    bicycle myCar = new bicycle();
 
     // Call the honk() method (from the Vehicle class) on the myCar object
     myCar.honk();
 
-    // Display the value of the brand attribute (from the Vehicle class) and the value of Truck modelName from the Truck class
+    // Display the value of the brand attribute (from the Vehicle class) and the value of bicycle modelName from the bicycle class
     System.out.println(myCar.brand + " " + myCar.modelName);
   }
 
