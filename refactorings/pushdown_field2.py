@@ -32,6 +32,7 @@ class CutFieldListener(JavaParserLabeledListener):
         self.field_name = field_name
         self.rewriter = rewriter
         self.field_content = ""
+        self.import_statements = ""
 
         self.detected_field = False
         self.is_source_class = False
@@ -45,6 +46,14 @@ class CutFieldListener(JavaParserLabeledListener):
         class_name = ctx.IDENTIFIER().getText()
         if self.is_source_class and class_name == self.source_class:
             self.is_source_class = False
+
+    def enterImportDeclaration(self, ctx: JavaParserLabeled.ImportDeclarationContext):
+        statement = self.rewriter.getText(
+            program_name=self.rewriter.DEFAULT_PROGRAM_NAME,
+            start=ctx.start.tokenIndex,
+            stop=ctx.stop.tokenIndex
+        )
+        self.import_statements += statement + "\n"
 
     def exitVariableDeclaratorId(self, ctx: JavaParserLabeled.VariableDeclaratorIdContext):
         variable_name = ctx.IDENTIFIER().getText()
@@ -68,7 +77,7 @@ class CutFieldListener(JavaParserLabeledListener):
 
 
 class PasteFieldListener(JavaParserLabeledListener):
-    def __init__(self, source_class, field_content, rewriter: TokenStreamRewriter):
+    def __init__(self, source_class, field_content, import_statements, rewriter: TokenStreamRewriter):
         """
         Inserts field declaration to children classes.
         Args:
@@ -81,6 +90,7 @@ class PasteFieldListener(JavaParserLabeledListener):
         self.source_class = source_class
         self.rewriter = rewriter
         self.field_content = field_content
+        self.import_statements = import_statements
         self.is_source_class = False
 
     def enterClassDeclaration(self, ctx: JavaParserLabeled.ClassDeclarationContext):
@@ -93,6 +103,13 @@ class PasteFieldListener(JavaParserLabeledListener):
         if self.is_source_class and class_name == self.source_class:
             self.is_source_class = False
 
+    def exitPackageDeclaration(self, ctx: JavaParserLabeled.PackageDeclarationContext):
+        self.rewriter.insertAfter(
+            program_name=self.rewriter.DEFAULT_PROGRAM_NAME,
+            index=ctx.stop.tokenIndex,
+            text="\n" + self.import_statements
+        )
+
     def enterClassBody(self, ctx: JavaParserLabeled.ClassBodyContext):
         if self.is_source_class:
             self.rewriter.insertAfter(
@@ -103,14 +120,21 @@ class PasteFieldListener(JavaParserLabeledListener):
 
 def main(udb_path, source_package, source_class, field_name, target_classes: list, *args, **kwargs):
     db = und.open(udb_path)
-    source_class_ent = db.lookup(f"{source_package}.{source_class}", "Class")
+    source_class_ents = db.lookup(f"{source_package}.{source_class}", "Class")
     target_class_ents = []
+    source_class_ent = None
 
-    if len(source_class_ent) == 0:
+    if len(source_class_ents) == 0:
         logger.error(f"Cannot find source class: {source_class}")
         return
     else:
-        source_class_ent = source_class_ent[0]
+        for ent in source_class_ents:
+            if ent.simplename() == source_class:
+                source_class_ent = ent
+                break
+    if source_class_ent is None:
+        logger.error(f"Cannot find source class: {source_class}")
+        return
 
     field_ent = db.lookup(f"{source_package}.{source_class}.{field_name}", "Variable")
     if len(field_ent) == 0:
@@ -118,10 +142,6 @@ def main(udb_path, source_package, source_class, field_name, target_classes: lis
         return
     else:
         field_ent = field_ent[0]
-
-    if field_ent.kind().check("Private"):
-        logger.error("Cannot pushdown private field.")
-        return
 
     for ref in source_class_ent.refs("extendBy"):
         if ref.ent().simplename() not in target_classes:
@@ -142,18 +162,18 @@ def main(udb_path, source_package, source_class, field_name, target_classes: lis
         has_write=True,
         source_class=source_class,
         field_name=field_name,
-        debug=True
+        debug=False
     )
     # Insert field in children classes
-    field_content = listener.field_content
     for target_class in target_class_ents:
         parse_and_walk(
             file_path=target_class.parent().longname(),
             listener_class=PasteFieldListener,
             has_write=True,
             source_class=target_class.simplename(),
-            field_content=field_content,
-            debug=True
+            field_content=listener.field_content,
+            import_statements=listener.import_statements,
+            debug=False
         )
     db.close()
 
