@@ -110,7 +110,7 @@ def main(project_db_path=None, initial_value=1.0):
     """
 
     # csv_path = os.path.abspath('../metrics/mdg/MDG.csv')
-    csv_path = os.path.join(os.path.dirname(__file__), 'mdg/MDG.csv')
+    csv_path = os.path.join(os.path.dirname(__file__), 'mdg_/MDG.csv')
     export_understand_dependencies_csv(
         csv_path=csv_path,
         db_path=project_db_path

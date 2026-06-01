@@ -1,0 +1,120 @@
+digraph {
+	subgraph "cluster_SampleStatistic.SampleStatistic()" {
+		label="SampleStatistic()" style=dashed
+		"SampleStatistic.SampleStatistic()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.reset()" [label="reset()" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleStatistic.SampleStatistic()" -> "SampleStatistic.reset()" [color=blue style=solid]
+	}
+	subgraph "cluster_SampleStatistic.reset()" {
+		label="reset()" style=dashed
+		"SampleStatistic.reset()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.reset()_SampleStatistic.minValue" [label=minValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()" -> "SampleStatistic.reset()_SampleStatistic.minValue" [color=orange style=solid]
+		"SampleStatistic.reset()_SampleStatistic.x" [label=x fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()" -> "SampleStatistic.reset()_SampleStatistic.x" [color=orange style=solid]
+		"SampleStatistic.reset()_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()" -> "SampleStatistic.reset()_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.reset()_SampleStatistic.x2" [label=x2 fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()" -> "SampleStatistic.reset()_SampleStatistic.x2" [color=orange style=solid]
+		"SampleStatistic.reset()_SampleStatistic.maxValue" [label=maxValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()" -> "SampleStatistic.reset()_SampleStatistic.maxValue" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleStatistic.operatorPlusEquals(double value)" {
+		label="operatorPlusEquals(double value)" style=dashed
+		"SampleStatistic.operatorPlusEquals(double value)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)" -> "SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.x2" [label=x2 fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)" -> "SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.x2" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.maxValue" [label=maxValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)" -> "SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.maxValue" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.maxValue" [label=maxValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)" -> "SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.maxValue" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.minValue" [label=minValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)" -> "SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.minValue" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.minValue" [label=minValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)" -> "SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.minValue" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.x" [label=x fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)" -> "SampleStatistic.operatorPlusEquals(double value)_SampleStatistic.x" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleStatistic.samples()" {
+		label="samples()" style=dashed
+		"SampleStatistic.samples()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.samples()_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.samples()" -> "SampleStatistic.samples()_SampleStatistic.n" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleStatistic.mean()" {
+		label="mean()" style=dashed
+		"SampleStatistic.mean()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.mean()_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.mean()" -> "SampleStatistic.mean()_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.mean()_SampleStatistic.x" [label=x fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.mean()" -> "SampleStatistic.mean()_SampleStatistic.x" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleStatistic.variance()" {
+		label="variance()" style=dashed
+		"SampleStatistic.variance()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.variance()_SampleStatistic.x" [label=x fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.variance()" -> "SampleStatistic.variance()_SampleStatistic.x" [color=orange style=solid]
+		"SampleStatistic.variance()_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.variance()" -> "SampleStatistic.variance()_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.variance()_SampleStatistic.x2" [label=x2 fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.variance()" -> "SampleStatistic.variance()_SampleStatistic.x2" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleStatistic.stdDev()" {
+		label="stdDev()" style=dashed
+		"SampleStatistic.stdDev()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.stdDev()_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.stdDev()" -> "SampleStatistic.stdDev()_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.variance()" [label="variance()" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleStatistic.stdDev()" -> "SampleStatistic.variance()" [color=blue style=solid]
+	}
+	subgraph "cluster_SampleStatistic.min()" {
+		label="min()" style=dashed
+		"SampleStatistic.min()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.min()_SampleStatistic.minValue" [label=minValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.min()" -> "SampleStatistic.min()_SampleStatistic.minValue" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleStatistic.max()" {
+		label="max()" style=dashed
+		"SampleStatistic.max()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.max()_SampleStatistic.maxValue" [label=maxValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.max()" -> "SampleStatistic.max()_SampleStatistic.maxValue" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleStatistic.confidence(int pPercentage)" {
+		label="confidence(int pPercentage)" style=dashed
+		"SampleStatistic.confidence(int pPercentage)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.confidence(int pPercentage)_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.confidence(int pPercentage)" -> "SampleStatistic.confidence(int pPercentage)_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.tValue(double p,int df)" [label="tValue(double p,int df)" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleStatistic.confidence(int pPercentage)" -> "SampleStatistic.tValue(double p,int df)" [color=blue style=solid]
+		"SampleStatistic.stdDev()" [label="stdDev()" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleStatistic.confidence(int pPercentage)" -> "SampleStatistic.stdDev()" [color=blue style=solid]
+	}
+	subgraph "cluster_SampleStatistic.confidence(double pValue)" {
+		label="confidence(double pValue)" style=dashed
+		"SampleStatistic.confidence(double pValue)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.confidence(double pValue)_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.confidence(double pValue)" -> "SampleStatistic.confidence(double pValue)_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.stdDev()" [label="stdDev()" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleStatistic.confidence(double pValue)" -> "SampleStatistic.stdDev()" [color=blue style=solid]
+		"SampleStatistic.tValue(double p,int df)" [label="tValue(double p,int df)" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleStatistic.confidence(double pValue)" -> "SampleStatistic.tValue(double p,int df)" [color=blue style=solid]
+	}
+	subgraph "cluster_SampleStatistic.defaultErrorHandler(String msg)" {
+		label="defaultErrorHandler(String msg)" style=dashed
+		"SampleStatistic.defaultErrorHandler(String msg)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+	}
+	subgraph "cluster_SampleStatistic.setErrorHandler(java.util.function.Consumer<String> newHandler)" {
+		label="Consumer<String> newHandler)" style=dashed
+		"SampleStatistic.setErrorHandler(java.util.function.Consumer<String> newHandler)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+	}
+	subgraph "cluster_SampleStatistic.error(String msg)" {
+		label="error(String msg)" style=dashed
+		"SampleStatistic.error(String msg)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+	}
+	subgraph "cluster_SampleStatistic.tValue(double p,int df)" {
+		label="tValue(double p,int df)" style=dashed
+		"SampleStatistic.tValue(double p,int df)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+	}
+}

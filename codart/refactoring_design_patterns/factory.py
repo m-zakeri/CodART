@@ -16,6 +16,7 @@ class FixCreatorListener(JavaParserLabeledListener):
                  common_token_stream: CommonTokenStream = None,
                  creator_identifier: str = None,
                  products_identifier: str = None, ):
+        self.last_import_token_index = -1
         self.interface_import_text = interface_import_text
         self.token_stream = common_token_stream
         self.creator_identifier = creator_identifier
@@ -34,6 +35,9 @@ class FixCreatorListener(JavaParserLabeledListener):
             raise TypeError('common_token_stream is None')
 
         self.creator_start_index = None
+
+    def enterImportDeclaration(self, ctx):
+        self.last_import_token_index = ctx.stop.tokenIndex
 
     def enterClassDeclaration(self, ctx: JavaParserLabeled.ClassDeclarationContext):
         if ctx.IDENTIFIER().getText() == self.creator_identifier:
@@ -72,23 +76,72 @@ class FixCreatorListener(JavaParserLabeledListener):
     def exitPackageDeclaration(self, ctx: JavaParserLabeled.PackageDeclarationContext):
         self.packageIndex = ctx.SEMI().symbol.tokenIndex
 
+    # def exitCompilationUnit(self, ctx: JavaParserLabeled.CompilationUnitContext):
+    #     self.token_stream_rewriter.insertAfter(program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
+    #                                            index=self.packageIndex,
+    #                                            text='\n' + self.interface_import_text + '\n')
+    #
+    #     for item in self.productVarTypeIndex:
+    #         self.token_stream_rewriter.replace(program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
+    #                                            from_idx=item,
+    #                                            to_idx=item,
+    #                                            text=self.interfaceName)
+    #
+    #     new_product_method = "\n"
+    #     for item in self.productConstructorMethod:
+    #         new_product_method += item
+    #     self.token_stream_rewriter.insertAfter(program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
+    #                                            index=self.creator_start_index,
+    #                                            text=new_product_method)
+
     def exitCompilationUnit(self, ctx: JavaParserLabeled.CompilationUnitContext):
-        self.token_stream_rewriter.insertAfter(program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
-                                               index=self.packageIndex,
-                                               text='\n' + self.interface_import_text + '\n')
 
+        # -------------------------------
+        # 1) Safe insert for import block
+        # -------------------------------
+        index = self.packageIndex
+
+        # if no package declaration, try last import index
+        if index is None:
+            if hasattr(self, "last_import_token_index") and self.last_import_token_index is not None:
+                index = self.last_import_token_index
+            else:
+                # worst case: insert at top
+                index = 0
+
+        import_text = '\n' + self.interface_import_text + '\n'
+        self.token_stream_rewriter.insertAfter(
+            program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
+            index=index,
+            text=import_text
+        )
+
+        # -------------------------------
+        # 2) Replace product variable types
+        # -------------------------------
         for item in self.productVarTypeIndex:
-            self.token_stream_rewriter.replace(program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
-                                               from_idx=item,
-                                               to_idx=item,
-                                               text=self.interfaceName)
+            self.token_stream_rewriter.replace(
+                program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
+                from_idx=item,
+                to_idx=item,
+                text=self.interfaceName
+            )
 
-        new_product_method = "\n"
-        for item in self.productConstructorMethod:
-            new_product_method += item
-        self.token_stream_rewriter.insertAfter(program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
-                                               index=self.creator_start_index,
-                                               text=new_product_method)
+        # -------------------------------
+        # 3) Insert new product methods
+        # -------------------------------
+        new_product_method = "\n".join(self.productConstructorMethod) + "\n"
+
+        creator_index = self.creator_start_index
+        if creator_index is None:
+            # Last fallback: append before final "}"
+            creator_index = ctx.stop.tokenIndex - 1
+
+        self.token_stream_rewriter.insertAfter(
+            program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
+            index=creator_index,
+            text=new_product_method
+        )
 
 
 class FixProductsListener(JavaParserLabeledListener):
@@ -284,6 +337,11 @@ class Factory:
         return result
 
     def refactor(self, sensitivity, edit=True):
+        # new
+        index_to_key = {
+            v['index']: k
+            for k, v in self.index_dic.items()
+        }
         reports = []
         index_dic_keys = list(self.index_dic.keys())
         creator_candidates = [v for v, d in self.class_diagram.out_degree() if d >= 2]
@@ -296,8 +354,18 @@ class Factory:
 
             method_class_dic = {}
             for product_candidate_index in products_candidates:
-                product_candidate = index_dic_keys[int(product_candidate_index)]
+                # print("index_dic_keys length:", len(index_dic_keys))
+                # print("product_candidate_index:", product_candidate_index)
+                # print("index_dic_keys:", index_dic_keys)
+
+                # product_candidate = index_dic_keys[int(product_candidate_index)]
+                # product_candidate_path = self.index_dic[product_candidate]['path']
+                product_candidate_index = int(product_candidate_index)
+                if product_candidate_index not in index_to_key:
+                    continue
+                product_candidate = index_to_key[product_candidate_index]
                 product_candidate_path = self.index_dic[product_candidate]['path']
+
                 product_candidate_class_name = product_candidate.split('-')[1]
                 parser = get_parser(product_candidate_path)
 

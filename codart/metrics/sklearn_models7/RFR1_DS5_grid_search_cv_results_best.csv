@@ -1,0 +1,2 @@
+best_parameters_development_set,best_score_development_set,best_score_test_set:
+"{'max_depth': 40, 'n_estimators': 100}",-0.1696158174074894,-0.17410209720015482

@@ -54,6 +54,9 @@ class ConstructorEditorListener(JavaParserLabeledListener):
             "classes": dict(),
             "interfaces": set()
         }
+        self.packageIndex = None
+        self.last_import_token_index = None
+
         if common_token_stream is not None:
             self.token_stream_rewriter = TokenStreamRewriter(common_token_stream)
         else:
@@ -363,6 +366,9 @@ class ConstructorEditorListener(JavaParserLabeledListener):
         self.package = ctx.qualifiedName().getText()
         self.last_import_token_index = ctx.stop.tokenIndex
 
+    def exitPackageDeclaration(self, ctx):
+        self.packageIndex = ctx.SEMI().symbol.tokenIndex
+
     def enterImportDeclaration(self, ctx: JavaParserLabeled.ImportDeclarationContext):
         self.last_import_token_index = ctx.stop.tokenIndex
         if '*' in ctx.getText():
@@ -382,7 +388,11 @@ class ConstructorEditorListener(JavaParserLabeledListener):
     def exitClassDeclaration(self, ctx: JavaParserLabeled.ClassDeclarationContext):
         # add current package dependee
         for key, value in self.index_dic.items():
-            package, file_name, class_name = key.split('-')
+            # package, file_name, class_name = key.split('-')
+            parts = key.split('-')
+            class_name = parts[-1]
+            file_name = parts[-2]
+            package = '-'.join(parts[:-2])
             if (self.package == package) and (class_name not in self.dependees):
                 dependee = self.get_dependee_struct()
                 dependee.name = class_name
@@ -548,22 +558,59 @@ class ConstructorEditorListener(JavaParserLabeledListener):
                                             {'type': 'method_call', 'value': dependency.getText()}
                                         )
 
+    # def enterConstructorDeclaration(self, ctx: JavaParserLabeled.ConstructorDeclarationContext):
+    #     if self.class_depth == 1:
+    #         constructor = self.get_constructor_struct()
+    #         constructor.start_location = ctx.block().start.tokenIndex
+    #         constructor.stop_location = ctx.stop.tokenIndex
+    #         constructor.formal_parameters_start_location = ctx.formalParameters().start.tokenIndex
+    #         if ctx.formalParameters().formalParameterList() is not None:
+    #             for formal_parameter in ctx.formalParameters().formalParameterList().formalParameter():
+    #                 formal_parameter_s = self.get_formal_parameter_struct()
+    #                 formal_parameter_s.identifier = formal_parameter.variableDeclaratorId().getText()
+    #                 formal_parameter_s.type = formal_parameter.typeType().getText()
+    #                 formal_parameter_s.location = (
+    #                     formal_parameter.start.tokenIndex,
+    #                     formal_parameter.stop.tokenIndex
+    #                 )
+    #                 constructor.formal_parameters.append(formal_parameter_s)
+    #         self.constructors.append(constructor)
+    #         self.current_constructor = constructor
+
     def enterConstructorDeclaration(self, ctx: JavaParserLabeled.ConstructorDeclarationContext):
         if self.class_depth == 1:
             constructor = self.get_constructor_struct()
             constructor.start_location = ctx.block().start.tokenIndex
             constructor.stop_location = ctx.stop.tokenIndex
             constructor.formal_parameters_start_location = ctx.formalParameters().start.tokenIndex
-            if ctx.formalParameters().formalParameterList() is not None:
-                for formal_parameter in ctx.formalParameters().formalParameterList().formalParameter():
+
+            fpl = ctx.formalParameters().formalParameterList()
+            if fpl is not None:
+
+                # 1️⃣ normal parameters
+                if hasattr(fpl, "formalParameter"):
+                    for fp in fpl.formalParameter():
+                        formal_parameter_s = self.get_formal_parameter_struct()
+                        formal_parameter_s.identifier = fp.variableDeclaratorId().getText()
+                        formal_parameter_s.type = fp.typeType().getText()
+                        formal_parameter_s.location = (
+                            fp.start.tokenIndex,
+                            fp.stop.tokenIndex
+                        )
+                        constructor.formal_parameters.append(formal_parameter_s)
+
+                # 2️⃣ varargs parameter (can exist alone or at the end)
+                if hasattr(fpl, "lastFormalParameter") and fpl.lastFormalParameter() is not None:
+                    lfp = fpl.lastFormalParameter()
                     formal_parameter_s = self.get_formal_parameter_struct()
-                    formal_parameter_s.identifier = formal_parameter.variableDeclaratorId().getText()
-                    formal_parameter_s.type = formal_parameter.typeType().getText()
+                    formal_parameter_s.identifier = lfp.variableDeclaratorId().getText()
+                    formal_parameter_s.type = lfp.typeType().getText()
                     formal_parameter_s.location = (
-                        formal_parameter.start.tokenIndex,
-                        formal_parameter.stop.tokenIndex
+                        lfp.start.tokenIndex,
+                        lfp.stop.tokenIndex
                     )
                     constructor.formal_parameters.append(formal_parameter_s)
+
             self.constructors.append(constructor)
             self.current_constructor = constructor
 
@@ -609,15 +656,37 @@ class ConstructorEditorListener(JavaParserLabeledListener):
                     )
                     self.field_variables[identifier].constructors_info.append(constructor_info)
 
-    def exitCompilationUnit(self, ctx:JavaParserLabeled.CompilationUnitContext):
+    # def exitCompilationUnit(self, ctx:JavaParserLabeled.CompilationUnitContext):
+    #     import_text = ''
+    #     for interface in self.result['interfaces']:
+    #         interface = interface.split('-')
+    #         import_text += f"\nimport {interface[0]}.I{interface[2]};"
+    #     self.token_stream_rewriter.insertAfter(
+    #         self.last_import_token_index,
+    #         import_text,
+    #         program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME
+    #     )
+
+    def exitCompilationUnit(self, ctx: JavaParserLabeled.CompilationUnitContext):
         import_text = ''
         for interface in self.result['interfaces']:
-            interface = interface.split('-')
-            import_text += f"\nimport {interface[0]}.I{interface[2]};"
+            parts = interface.split('-')
+            package = '-'.join(parts[:-2])
+            class_name = parts[-1]
+            import_text += f"\nimport {package}.I{class_name};"
+
+        # Decide insertion point safely
+        if self.last_import_token_index is not None:
+            insert_index = self.last_import_token_index
+        elif self.packageIndex is not None:
+            insert_index = self.packageIndex
+        else:
+            insert_index = 0
+
         self.token_stream_rewriter.insertAfter(
-            self.last_import_token_index,
-            import_text,
-            program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME
+            program_name=self.token_stream_rewriter.DEFAULT_PROGRAM_NAME,
+            index=insert_index,
+            text=import_text
         )
 
 
@@ -628,6 +697,10 @@ class Injection:
         self.index_dic_keys = list(index_dic.keys())
         self.files = files
         self.class_diagram = class_diagram
+        self.index_to_key = {
+            v['index']: k
+            for k, v in self.index_dic.items()
+        }
 
     def refactor(self):
         print('Start injection refactoring . . .')
@@ -635,7 +708,12 @@ class Injection:
         interfaces = set()
         classes = dict()
         token_stream_rewriter_dict = dict()
-        roots_long_name = [self.index_dic_keys[n] for n, d in self.class_diagram.in_degree() if d == 0]
+        # roots_long_name = [self.index_dic_keys[n] for n, d in self.class_diagram.in_degree() if d == 0]
+        roots_long_name = [
+            self.index_to_key[n]
+            for n, d in self.class_diagram.in_degree()
+            if d == 0 and n in self.index_to_key
+        ]
 
         for f in self.files:
             parser, tokens = get_parser_and_tokens(f)
@@ -666,7 +744,15 @@ class Injection:
                 token_stream_rewriter_dict[f] = listener.token_stream_rewriter.getDefaultText()
 
         # add interfaces
+        # for interface in interfaces:
+        #     class_name = interface.split('-')[-1]
+        #     path = self.index_dic[interface]['path']
+        #     self.create_injection_interface(path, class_name)
         for interface in interfaces:
+            if interface not in self.index_dic:
+                print(f"Warning: skipping interface {interface} because it's missing in index_dic")
+                continue
+
             class_name = interface.split('-')[-1]
             path = self.index_dic[interface]['path']
             self.create_injection_interface(path, class_name)
@@ -701,24 +787,49 @@ class Injection:
         ic.save()
         ic.add_implement_statement_to_class(path)
 
+    # def find_injector_path(self, long_name):
+    #     path = self.index_dic[long_name]['path']
+    #     first_package = long_name.split('-')[0]
+    #     first_package = first_package.split('.')[0]
+    #     splitted_path = path.split('/')
+    #     return '/'.join(splitted_path[:splitted_path.index(first_package) + 1]) + '/'
+
     def find_injector_path(self, long_name):
-        path = self.index_dic[long_name]['path']
-        first_package = long_name.split('-')[0]
-        first_package = first_package.split('.')[0]
+        info = self.index_dic.get(long_name)
+        if not info:
+            raise KeyError(f"Index key not found: {long_name}")
+
+        path = info['path'].replace('\\', '/')
         splitted_path = path.split('/')
-        return '/'.join(splitted_path[:splitted_path.index(first_package) + 1]) + '/'
+
+        package = long_name.split('-')[0]
+        first_package = package.split('.')[0] if package else None
+
+        if first_package and first_package in splitted_path:
+            return '/'.join(
+                splitted_path[:splitted_path.index(first_package) + 1]
+            ) + '/'
+        else:
+            # Fallback: put injector next to the source file
+            return '/'.join(splitted_path[:-1]) + '/'
 
     def prepare_injector(self, classes, index_list):
         injector_path = self.find_injector_path(index_list[0])
         injector_name = 'Injector'
 
         injector = Injector(injector_name, injector_path, self.base_dirs, self.index_dic)
+        print("\n--- KEYS IN INDEX_DIC RELATED TO TRANSLOG ---")
+        for k in self.index_dic:
+            if "org.elasticsearch.index.translog" in k:
+                print(k)
+        print("------------------------------------------------\n")
+
         injector.create(classes)
         injector.inject(index_list)
 
 
 if __name__ == "__main__":
-    project_name = '85_shop'
+    project_name = '61_noen'
     java_project_address = config.projects_info[project_name]['path']
     base_dirs = config.projects_info[project_name]['base_dirs']
     files = File.find_all_file(java_project_address, 'java')

@@ -21,7 +21,7 @@ sys.path.append("C:\\Program Files\\SciTools\\bin\\pc-win64\\python")
 import understand as und
 
 
-#from java8speedy.parser import sa_javalabeled
+#from speedy.src.java8speedy.parser import sa_javalabeled
 
 from codart import config
 

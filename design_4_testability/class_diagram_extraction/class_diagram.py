@@ -162,14 +162,45 @@ class ClassDiagramListener(JavaParserLabeledListener):
             self.class_dic[current_class] = dependee_dic
 
 
-    def enterConstructorDeclaration(self, ctx:JavaParserLabeled.ConstructorDeclarationContext):
-        if ctx.formalParameters().formalParameterList():
-            for parameter in ctx.formalParameters().formalParameterList().formalParameter():
-                parameter_type = parameter.typeType().getText()
-                package, file_name = Path.find_package_of_dependee(parameter_type, self.imports, self.imports_star,
-                                                                   self.index_dic)
-                if package:
-                    self.number_of_constructor_params += 1
+    # def enterConstructorDeclaration(self, ctx:JavaParserLabeled.ConstructorDeclarationContext):
+    #     if ctx.formalParameters().formalParameterList():
+    #         for parameter in ctx.formalParameters().formalParameterList().formalParameter():
+    #             parameter_type = parameter.typeType().getText()
+    #             package, file_name = Path.find_package_of_dependee(parameter_type, self.imports, self.imports_star,
+    #                                                                self.index_dic)
+    #             if package:
+    #                 self.number_of_constructor_params += 1
+    def get_parameters_from_formalParameterList(self, fp_list_ctx):
+        """
+        Recursively extracts all FormalParameterContext instances
+        from any variant of formalParameterList context (normal or List1).
+        """
+        parameters = []
+
+        if hasattr(fp_list_ctx, "formalParameter") and fp_list_ctx.formalParameter():
+            # normal parameter list
+            parameters.extend(fp_list_ctx.formalParameter())
+
+        elif hasattr(fp_list_ctx, "lastFormalParameter") and fp_list_ctx.lastFormalParameter():
+            # recursive list: process nested formalParameters if exist
+            if hasattr(fp_list_ctx, "formalParameters") and fp_list_ctx.formalParameters():
+                parameters.extend(self.get_parameters_from_formalParameterList(fp_list_ctx.formalParameters()))
+            # add the last parameter
+            parameters.append(fp_list_ctx.lastFormalParameter())
+
+        return parameters
+
+    def enterConstructorDeclaration(self, ctx: JavaParserLabeled.ConstructorDeclarationContext):
+        fp_list_ctx = ctx.formalParameters().formalParameterList()
+        parameters = self.get_parameters_from_formalParameterList(fp_list_ctx)
+
+        for parameter in parameters:
+            parameter_type = parameter.typeType().getText()
+            package, file_name = Path.find_package_of_dependee(
+                parameter_type, self.imports, self.imports_star, self.index_dic
+            )
+            if package:
+                self.number_of_constructor_params += 1
 
 
 class MethodModificationTypeListener(JavaParserLabeledListener):
@@ -531,13 +562,17 @@ class ClassDiagram:
         nx.set_node_attributes(self.class_diagram_graph, ['class', 'abstract class', 'interface', 'enum'], "type")
 
     def make_class_diagram(self):
+        print("make_class_diagram() is called")
+        self.class_diagram_graph = nx.DiGraph()
         # add nodes to class_diagram
         total_number_of_constructor_params = 0
+        print("index_dic content:", self.index_dic)
         for c in self.index_dic:
             index = self.index_dic[c]['index']
             self.class_diagram_graph.add_node(index)
             self.class_diagram_graph.nodes[index]['type'] = self.index_dic[c]['type']
             self.class_diagram_graph.nodes[index]['name'] = c
+            print(f"Node {index} added: {self.class_diagram_graph.nodes[index]}")
 
         print('Start making class diagram . . .')
         for f in self.files:
@@ -556,13 +591,16 @@ class ClassDiagram:
             # print('graph:', graph)
             # add edges to class_diagram
             for c in graph:
+                if c not in self.index_dic:
+                    continue  # skip external or unknown classes
                 for i in graph[c]:
-                    if i in self.index_dic.keys():
-                        n1 = self.index_dic[c]['index']
-                        n2 = self.index_dic[i]['index']
-                        relation_type = listener.class_dic[c][i]
-                        self.class_diagram_graph.add_edge(n1, n2)
-                        self.class_diagram_graph[n1][n2]['relation_type'] = relation_type
+                    if i not in self.index_dic:
+                        continue  # skip external or unknown classes
+                    n1 = self.index_dic[c]['index']
+                    n2 = self.index_dic[i]['index']
+                    relation_type = listener.class_dic[c][i]
+                    self.class_diagram_graph.add_edge(n1, n2)
+                    self.class_diagram_graph[n1][n2]['relation_type'] = relation_type
         print('total_number_of_constructor_params: ', total_number_of_constructor_params)
         print('End making class diagram !')
 
@@ -577,9 +615,10 @@ class ClassDiagram:
         self.class_diagram_graph = nx.read_gml(address)
 
     def show(self, graph):
-        source = 15
+        source = 1
         predecessors = list(graph.predecessors(source))
-        edges = [(graph.nodes[dest], graph.nodes[source], graph.edges[(source, dest)]) for dest in predecessors]
+        print(predecessors)
+        edges = [(graph.nodes[dest], graph.nodes[source], graph.edges[(source, dest)]) for dest in predecessors if graph.has_edge(source, dest)]
         bfs_successors = dict(nx.bfs_successors(graph, source=source, depth_limit=1))
 
         edges += [(graph.nodes[key], graph.nodes[dest], graph.edges[(key, dest)]) for key in bfs_successors.keys() for dest in bfs_successors[key]]
@@ -601,9 +640,13 @@ class ClassDiagram:
         nx.draw_networkx_edge_labels(graph, pos, edge_labels=edges_label)
         nodes_label = nx.get_node_attributes(graph, 'type')
         nx.draw_networkx_labels(graph, pos_with_type, nodes_label)
+        print("Graph nodes:", graph.nodes(data=True))
+        print("Graph edges:", graph.edges())
+
         nodes_name = nx.get_node_attributes(graph, 'name')
         # for i in range(len(nodes_name)):
         for i in nodes:
+            print("Available keys in nodes_name:", nodes_name.keys())
             nodes_name[i] = nodes_name[i].split('-')[-1]
 
         nx.draw_networkx_labels(graph, pos_with_name, nodes_name)
@@ -780,8 +823,10 @@ if __name__ == "__main__":
 
     # cd.set_stereotypes()
     # cd.save('class_diagram.gml')
-    # cd.show(cd.class_diagram_graph)
+    cd.show(cd.class_diagram_graph)
 
 
     # CDG = cd.get_CDG()
     # cd.show(CDG)
+
+

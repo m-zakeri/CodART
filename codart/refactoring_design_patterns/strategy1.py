@@ -12,9 +12,9 @@ from time import time
 from antlr4 import *
 from antlr4.TokenStreamRewriter import TokenStreamRewriter
 
-from codart.gen.javaLabeled.JavaLexer import JavaLexer
-from codart.gen.javaLabeled.JavaParserLabeled import JavaParserLabeled
-from codart.gen.javaLabeled.JavaParserLabeledListener import JavaParserLabeledListener
+from codart.gen.JavaLexer import JavaLexer
+from codart.gen.JavaParserLabeled import JavaParserLabeled
+from codart.gen.JavaParserLabeledListener import JavaParserLabeledListener
 
 
 class StrategyPatternRefactoringListener(JavaParserLabeledListener):
@@ -57,6 +57,7 @@ class StrategyPatternRefactoringListener(JavaParserLabeledListener):
     def enterMethodDeclaration(self, ctx: JavaParserLabeled.MethodDeclarationContext):
         grand_parent_ctx = ctx.parentCtx.parentCtx
         self.method_selected = False
+        # print("*****", ctx.IDENTIFIER().getText())
         if ctx.IDENTIFIER().getText() == self.method_identifier:
             self.enter_method = True
             self.method_selected = True
@@ -65,11 +66,13 @@ class StrategyPatternRefactoringListener(JavaParserLabeledListener):
                                                                                  0).start.tokenIndex,
                                                                              ctx.formalParameters().stop.tokenIndex)
             self.old_method_Declaration = self.old_method_Declaration.replace(self.method_identifier, "doOperation")
+            # print("......", self.old_method_Declaration)
 
     def enterStatement2(self, ctx: JavaParserLabeled.Statement2Context):
         if self.method_selected:
             self.ifelse = True
             self.para = ctx.parExpression().expression().getText().split('==')
+            # print("-----", self.para)
             # Define new concrete strategy as subclass of strategy
             new_sub_class = ("\nclass SubNewClass"
                              + str(self.currentClass)
@@ -77,20 +80,25 @@ class StrategyPatternRefactoringListener(JavaParserLabeledListener):
                              + "@Override\n\t" + self.old_method_Declaration
                              + "\n\t"
                              )
+            print("vv", new_sub_class)
             body = self.token_stream_rewriter.getText("", ctx.statement(0).block().start.tokenIndex,
                                                       ctx.statement(0).block().stop.tokenIndex)
+            print("^^^^^^", body)
 
             # Make body for new subclass
             if body[0] != "{":
                 body = "{" + body + "}"
             self.newClasses += new_sub_class + body + "\n}"
+            # print("####", self.newClasses)
             self.currentClass += 1
 
     def exitClassDeclaration(self, ctx: JavaParserLabeled.ClassDeclarationContext):
         if self.enter_method:
+            # print("@@@@@", self.ifelse, self.inputPara)
             if self.ifelse and self.inputPara:
                 # Create new class(Create an interface of strategy class named MyStrategy)
                 self.interface = "\ninterface MyStrategy {\n\t" + self.new_method_Declaration + ";\n}"
+                # print("@@@@@", self.interface)
                 self.newClasses = self.newClasses.replace(self.old_method_Declaration, self.new_method_Declaration)
                 self.token_stream_rewriter.insertAfter(ctx.start.tokenIndex - 1,
                                                        text="\n" + self.interface + self.newClasses + "\n")
@@ -170,7 +178,7 @@ def main(args):
     print('Compiler result:')
     print(my_listener.token_stream_rewriter.getDefaultText())
 
-    with open('../../tests/strategy1/StrategyExample0.refactored.java', mode='w', newline='') as f:
+    with open('C:/Users/98910/Desktop/strategy/ex6.refactored.java', mode='w', newline='') as f:
         #    with open('StrategyExample1.refactored.java', mode='w', newline='') as f:
         #    with open('StrategyExample2.refactored.java', mode='w', newline='') as f:
         f.write(my_listener.token_stream_rewriter.getDefaultText())
@@ -184,7 +192,7 @@ if __name__ == '__main__':
     argparser = argparse.ArgumentParser()
     argparser.add_argument(
         '-n', '--file',
-        help='Input source', default=r'StrategyExample0.java')
+        help='Input source', default=r'C:\Users\98910\Desktop\strategy\ex.java')
     #        help = 'Input source', default = r'StrategyExample1.java')
     #        help = 'Input source', default = r'StrategyExample2.java')
     args_ = argparser.parse_args()

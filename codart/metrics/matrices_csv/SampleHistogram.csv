@@ -1,0 +1,13 @@
+,SampleStatistic(),reset(),operatorPlusEquals(double value),samples(),mean(),variance(),stdDev(),min(),max(),confidence(int pPercentage),confidence(double pValue),defaultErrorHandler(String msg),setErrorHandler(java.util.function.Consumer<String> newHandler),error(String msg),"tValue(double p,int df)","SampleHistogram(double low,double high,double width)",operatorPlusEquals(double value)',similarSamples(double d),printBuckets(),reset()'
+maxValue,c,t,"o, t",,,,,,r,,,,,,,,,,,
+minValue,c,t,"o, t",,,,,r,,,,,,,,,,,,
+n,c,t,t,r,o,o,o,,,o,o,,,,,,,,,
+x,c,t,t,,o,o,"o, R",,,"o, R","o, R",,,,,,,,,
+x2,c,t,t,,,o,"o, R",,,"o, R","o, R",,,,,,,,,
+x3,c,,,,,,,,,,,,,,,c,,,,
+SAMPLE_HISTOGRAM_MAXIMUM,,,,,,,,,,,,,,,,,,,,
+SAMPLE_HISTOGRAM_MINIMUM,,,,,,,,,,,,,,,,,,,,
+bucketCount,o,c,c,,,,,,,,,,,,,c,o,"o, R",c,o
+bucketLimit,,c,c,,,,,,,,,,,,,c,o,o,c,
+howManyBuckets,o,c,c,,,,,,,,,,,,,c,o,"o, R",c,o
+Total,"C, O","C, T","C, O, T",R,O,O,"O, R",R,R,"O, R","O, R",NaN,NaN,NaN,NaN,C,O,"O, R",C,O

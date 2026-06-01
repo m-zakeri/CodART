@@ -98,6 +98,8 @@ class DesignMetrics:
             if "Interface" in class_entity.kindname():
                 continue
             mit = class_entity.metric(['MaxInheritanceTree'])['MaxInheritanceTree']
+            if mit is None:
+                mit = 0
             MITs.append(mit)
 
         dbx.close()
@@ -330,6 +332,7 @@ class DesignMetrics:
                 if all_methods == 0:
                     mfa = 0
                 else:
+                    print(all_methods, implemented_methods)
                     mfa = round((all_methods - implemented_methods) / all_methods, 5)
         # print(class_entity.longname(), mfa)
         return 1. + mfa if mfa >= 0 else 1
@@ -378,6 +381,8 @@ class DesignMetrics:
         known_class_entities = dbx.ents(filter2)
         for class_entity in known_class_entities:
             class_metric = class_level_design_metric(class_entity)
+            if class_metric is None:
+                class_metric = 0
             scores.append(class_metric)
 
         dbx.close()

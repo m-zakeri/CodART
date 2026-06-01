@@ -83,7 +83,7 @@ from pymoo.optimize import minimize
 from pymoo.termination.default import DefaultMultiObjectiveTermination
 
 
-from codart.metrics.qmood import DesignQualityAttributes
+from codart.metrics.qmood2 import DesignQualityAttributes
 from codart.metrics.modularity import main as modularity_main
 from codart.metrics.testability_prediction2 import main as testability_main
 

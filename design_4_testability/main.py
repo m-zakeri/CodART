@@ -25,9 +25,11 @@ if __name__ == "__main__":
     #     'commons-codec',
     #     'xerces2j'
     # ]
-    java_projects = ["JSON-java"]
+    java_projects = ["bcel-5.2"]
     for java_project in java_projects:
         base_dirs, files, index_dic, cd = project_info(java_project)
+
+
         # cd.set_stereotypes()
         # cd.save('class_diagram.gml')
         #cd.load('class_diagram.gml')
@@ -38,15 +40,27 @@ if __name__ == "__main__":
         #     print(i)
         #g = cd.class_diagram_graph
         #print(len(list(nx.weakly_connected_components(g))))
-        # f = Factory(index_dic, cd.class_diagram_graph, base_dirs)
-        # report = f.refactor(0.1)
+        f = Factory(index_dic, cd.class_diagram_graph, base_dirs)
+        factory_report = f.refactor(0.1)
+
+        factory_count = len(factory_report)
+
         #
         # base_dirs, files, index_dic, cd = project_info(java_project)
 
         injection = Injection(base_dirs, index_dic, files, cd.class_diagram_graph)
-        injection.refactor()
+        injection_report = injection.refactor()
 
-        base_dirs, files, index_dic, cd = project_info(java_project)
+        injection_count = len(injection_report) if injection_report else 0
+
+        total_count = factory_count + injection_count
+
+        print("Factory refactorings:", factory_count)
+        print("Injection refactorings:", injection_count)
+        print("Total refactorings:", total_count)
+        # print("reports:",  report)
+        #
+        # base_dirs, files, index_dic, cd = project_info(java_project)
 
         # files = File.find_all_file(java_project_address, 'java')
         # index_dic = File.indexing_files_directory(files, 'class_index.json', base_dirs)

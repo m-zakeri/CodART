@@ -1,0 +1,1677 @@
+{
+    "org.apache.bcel-Constants-Constants": {
+        "index": 0,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/Constants.java",
+        "type": "interface"
+    },
+    "org.apache.bcel-ExceptionConstants-ExceptionConstants": {
+        "index": 1,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/ExceptionConstants.java",
+        "type": "interface"
+    },
+    "org.apache.bcel-Repository-Repository": {
+        "index": 2,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/Repository.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-AccessFlags-AccessFlags": {
+        "index": 3,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/AccessFlags.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Attribute-Attribute": {
+        "index": 4,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Attribute.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-AttributeReader-AttributeReader": {
+        "index": 5,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/AttributeReader.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.classfile-ClassFormatException-ClassFormatException": {
+        "index": 6,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ClassFormatException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ClassParser-ClassParser": {
+        "index": 7,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ClassParser.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Code-Code": {
+        "index": 8,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Code.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-CodeException-CodeException": {
+        "index": 9,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/CodeException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Constant-Constant": {
+        "index": 10,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Constant.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantClass-ConstantClass": {
+        "index": 11,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantClass.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantCP-ConstantCP": {
+        "index": 12,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantCP.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantDouble-ConstantDouble": {
+        "index": 13,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantDouble.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantFieldref-ConstantFieldref": {
+        "index": 14,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantFieldref.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantFloat-ConstantFloat": {
+        "index": 15,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantFloat.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantInteger-ConstantInteger": {
+        "index": 16,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantInteger.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantInterfaceMethodref-ConstantInterfaceMethodref": {
+        "index": 17,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantInterfaceMethodref.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantLong-ConstantLong": {
+        "index": 18,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantLong.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantMethodref-ConstantMethodref": {
+        "index": 19,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantMethodref.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantNameAndType-ConstantNameAndType": {
+        "index": 20,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantNameAndType.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantObject-ConstantObject": {
+        "index": 21,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantObject.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.classfile-ConstantPool-ConstantPool": {
+        "index": 22,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantPool.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantString-ConstantString": {
+        "index": 23,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantString.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantUtf8-ConstantUtf8": {
+        "index": 24,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantUtf8.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ConstantValue-ConstantValue": {
+        "index": 25,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ConstantValue.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Deprecated-Deprecated": {
+        "index": 26,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Deprecated.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-DescendingVisitor-DescendingVisitor": {
+        "index": 27,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/DescendingVisitor.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-EmptyVisitor-EmptyVisitor": {
+        "index": 28,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/EmptyVisitor.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-ExceptionTable-ExceptionTable": {
+        "index": 29,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/ExceptionTable.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Field-Field": {
+        "index": 30,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Field.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-FieldOrMethod-FieldOrMethod": {
+        "index": 31,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/FieldOrMethod.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-InnerClass-InnerClass": {
+        "index": 32,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/InnerClass.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-InnerClasses-InnerClasses": {
+        "index": 33,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/InnerClasses.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-JavaClass-JavaClass": {
+        "index": 34,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/JavaClass.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-LineNumber-LineNumber": {
+        "index": 35,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/LineNumber.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-LineNumberTable-LineNumberTable": {
+        "index": 36,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/LineNumberTable.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-LocalVariable-LocalVariable": {
+        "index": 37,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/LocalVariable.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-LocalVariableTable-LocalVariableTable": {
+        "index": 38,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/LocalVariableTable.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Method-Method": {
+        "index": 39,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Method.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Node-Node": {
+        "index": 40,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Node.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.classfile-PMGClass-PMGClass": {
+        "index": 41,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/PMGClass.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Signature-Signature": {
+        "index": 42,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Signature.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-SourceFile-SourceFile": {
+        "index": 43,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/SourceFile.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-StackMap-StackMap": {
+        "index": 44,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/StackMap.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-StackMapEntry-StackMapEntry": {
+        "index": 45,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/StackMapEntry.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-StackMapType-StackMapType": {
+        "index": 46,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/StackMapType.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Synthetic-Synthetic": {
+        "index": 47,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Synthetic.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Unknown-Unknown": {
+        "index": 48,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Unknown.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Utility-Utility": {
+        "index": 49,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Utility.java",
+        "type": "class"
+    },
+    "org.apache.bcel.classfile-Visitor-Visitor": {
+        "index": 50,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/classfile/Visitor.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-AALOAD-AALOAD": {
+        "index": 51,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/AALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-AASTORE-AASTORE": {
+        "index": 52,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/AASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ACONST_NULL-ACONST_NULL": {
+        "index": 53,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ACONST_NULL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-AllocationInstruction-AllocationInstruction": {
+        "index": 54,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/AllocationInstruction.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-ALOAD-ALOAD": {
+        "index": 55,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ANEWARRAY-ANEWARRAY": {
+        "index": 56,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ANEWARRAY.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ARETURN-ARETURN": {
+        "index": 57,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ARETURN.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ArithmeticInstruction-ArithmeticInstruction": {
+        "index": 58,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ArithmeticInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ArrayInstruction-ArrayInstruction": {
+        "index": 59,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ArrayInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ARRAYLENGTH-ARRAYLENGTH": {
+        "index": 60,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ARRAYLENGTH.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ArrayType-ArrayType": {
+        "index": 61,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ArrayType.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ASTORE-ASTORE": {
+        "index": 62,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ATHROW-ATHROW": {
+        "index": 63,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ATHROW.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-BALOAD-BALOAD": {
+        "index": 64,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/BALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-BasicType-BasicType": {
+        "index": 65,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/BasicType.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-BASTORE-BASTORE": {
+        "index": 66,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/BASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-BIPUSH-BIPUSH": {
+        "index": 67,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/BIPUSH.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-BranchHandle-BranchHandle": {
+        "index": 68,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/BranchHandle.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-BranchInstruction-BranchInstruction": {
+        "index": 69,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/BranchInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-BREAKPOINT-BREAKPOINT": {
+        "index": 70,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/BREAKPOINT.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-CALOAD-CALOAD": {
+        "index": 71,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/CALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-CASTORE-CASTORE": {
+        "index": 72,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/CASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-CHECKCAST-CHECKCAST": {
+        "index": 73,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/CHECKCAST.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ClassGen-ClassGen": {
+        "index": 74,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ClassGen.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ClassGenException-ClassGenException": {
+        "index": 75,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ClassGenException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ClassObserver-ClassObserver": {
+        "index": 76,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ClassObserver.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-CodeExceptionGen-CodeExceptionGen": {
+        "index": 77,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/CodeExceptionGen.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-CompoundInstruction-CompoundInstruction": {
+        "index": 78,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/CompoundInstruction.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-ConstantPoolGen-ConstantPoolGen": {
+        "index": 79,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ConstantPoolGen.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ConstantPushInstruction-ConstantPushInstruction": {
+        "index": 80,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ConstantPushInstruction.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-ConversionInstruction-ConversionInstruction": {
+        "index": 81,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ConversionInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-CPInstruction-CPInstruction": {
+        "index": 82,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/CPInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-D2F-D2F": {
+        "index": 83,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/D2F.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-D2I-D2I": {
+        "index": 84,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/D2I.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-D2L-D2L": {
+        "index": 85,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/D2L.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DADD-DADD": {
+        "index": 86,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DADD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DALOAD-DALOAD": {
+        "index": 87,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DASTORE-DASTORE": {
+        "index": 88,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DCMPG-DCMPG": {
+        "index": 89,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DCMPG.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DCMPL-DCMPL": {
+        "index": 90,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DCMPL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DCONST-DCONST": {
+        "index": 91,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DCONST.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DDIV-DDIV": {
+        "index": 92,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DDIV.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DLOAD-DLOAD": {
+        "index": 93,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DLOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DMUL-DMUL": {
+        "index": 94,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DMUL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DNEG-DNEG": {
+        "index": 95,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DNEG.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DREM-DREM": {
+        "index": 96,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DREM.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DRETURN-DRETURN": {
+        "index": 97,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DRETURN.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DSTORE-DSTORE": {
+        "index": 98,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DSTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DSUB-DSUB": {
+        "index": 99,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DSUB.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DUP-DUP": {
+        "index": 100,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DUP.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DUP2-DUP2": {
+        "index": 101,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DUP2.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DUP2_X1-DUP2_X1": {
+        "index": 102,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DUP2_X1.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DUP2_X2-DUP2_X2": {
+        "index": 103,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DUP2_X2.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DUP_X1-DUP_X1": {
+        "index": 104,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DUP_X1.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-DUP_X2-DUP_X2": {
+        "index": 105,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/DUP_X2.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-EmptyVisitor-EmptyVisitor": {
+        "index": 106,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/EmptyVisitor.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ExceptionThrower-ExceptionThrower": {
+        "index": 107,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ExceptionThrower.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-F2D-F2D": {
+        "index": 108,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/F2D.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-F2I-F2I": {
+        "index": 109,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/F2I.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-F2L-F2L": {
+        "index": 110,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/F2L.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FADD-FADD": {
+        "index": 111,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FADD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FALOAD-FALOAD": {
+        "index": 112,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FASTORE-FASTORE": {
+        "index": 113,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FCMPG-FCMPG": {
+        "index": 114,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FCMPG.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FCMPL-FCMPL": {
+        "index": 115,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FCMPL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FCONST-FCONST": {
+        "index": 116,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FCONST.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FDIV-FDIV": {
+        "index": 117,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FDIV.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FieldGen-FieldGen": {
+        "index": 118,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FieldGen.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FieldGenOrMethodGen-FieldGenOrMethodGen": {
+        "index": 119,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FieldGenOrMethodGen.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FieldInstruction-FieldInstruction": {
+        "index": 120,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FieldInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FieldObserver-FieldObserver": {
+        "index": 121,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FieldObserver.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-FieldOrMethod-FieldOrMethod": {
+        "index": 122,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FieldOrMethod.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FLOAD-FLOAD": {
+        "index": 123,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FLOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FMUL-FMUL": {
+        "index": 124,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FMUL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FNEG-FNEG": {
+        "index": 125,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FNEG.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FREM-FREM": {
+        "index": 126,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FREM.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FRETURN-FRETURN": {
+        "index": 127,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FRETURN.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FSTORE-FSTORE": {
+        "index": 128,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FSTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-FSUB-FSUB": {
+        "index": 129,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/FSUB.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-GETFIELD-GETFIELD": {
+        "index": 130,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/GETFIELD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-GETSTATIC-GETSTATIC": {
+        "index": 131,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/GETSTATIC.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-GOTO-GOTO": {
+        "index": 132,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/GOTO.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-GotoInstruction-GotoInstruction": {
+        "index": 133,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/GotoInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-GOTO_W-GOTO_W": {
+        "index": 134,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/GOTO_W.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-I2B-I2B": {
+        "index": 135,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/I2B.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-I2C-I2C": {
+        "index": 136,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/I2C.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-I2D-I2D": {
+        "index": 137,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/I2D.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-I2F-I2F": {
+        "index": 138,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/I2F.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-I2L-I2L": {
+        "index": 139,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/I2L.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-I2S-I2S": {
+        "index": 140,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/I2S.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IADD-IADD": {
+        "index": 141,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IADD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IALOAD-IALOAD": {
+        "index": 142,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IAND-IAND": {
+        "index": 143,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IAND.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IASTORE-IASTORE": {
+        "index": 144,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ICONST-ICONST": {
+        "index": 145,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ICONST.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IDIV-IDIV": {
+        "index": 146,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IDIV.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IFEQ-IFEQ": {
+        "index": 147,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IFEQ.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IFGE-IFGE": {
+        "index": 148,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IFGE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IFGT-IFGT": {
+        "index": 149,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IFGT.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IfInstruction-IfInstruction": {
+        "index": 150,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IfInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IFLE-IFLE": {
+        "index": 151,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IFLE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IFLT-IFLT": {
+        "index": 152,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IFLT.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IFNE-IFNE": {
+        "index": 153,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IFNE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IFNONNULL-IFNONNULL": {
+        "index": 154,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IFNONNULL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IFNULL-IFNULL": {
+        "index": 155,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IFNULL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IF_ACMPEQ-IF_ACMPEQ": {
+        "index": 156,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IF_ACMPEQ.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IF_ACMPNE-IF_ACMPNE": {
+        "index": 157,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IF_ACMPNE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IF_ICMPEQ-IF_ICMPEQ": {
+        "index": 158,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IF_ICMPEQ.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IF_ICMPGE-IF_ICMPGE": {
+        "index": 159,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IF_ICMPGE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IF_ICMPGT-IF_ICMPGT": {
+        "index": 160,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IF_ICMPGT.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IF_ICMPLE-IF_ICMPLE": {
+        "index": 161,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IF_ICMPLE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IF_ICMPLT-IF_ICMPLT": {
+        "index": 162,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IF_ICMPLT.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IF_ICMPNE-IF_ICMPNE": {
+        "index": 163,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IF_ICMPNE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IINC-IINC": {
+        "index": 164,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IINC.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ILOAD-ILOAD": {
+        "index": 165,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ILOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IMPDEP1-IMPDEP1": {
+        "index": 166,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IMPDEP1.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IMPDEP2-IMPDEP2": {
+        "index": 167,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IMPDEP2.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IMUL-IMUL": {
+        "index": 168,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IMUL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IndexedInstruction-IndexedInstruction": {
+        "index": 169,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IndexedInstruction.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-INEG-INEG": {
+        "index": 170,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/INEG.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-INSTANCEOF-INSTANCEOF": {
+        "index": 171,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/INSTANCEOF.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-Instruction-Instruction": {
+        "index": 172,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/Instruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-InstructionComparator-InstructionComparator": {
+        "index": 173,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/InstructionComparator.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-InstructionConstants-InstructionConstants": {
+        "index": 174,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/InstructionConstants.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-InstructionFactory-InstructionFactory": {
+        "index": 175,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/InstructionFactory.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-InstructionHandle-InstructionHandle": {
+        "index": 176,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/InstructionHandle.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-InstructionList-InstructionList": {
+        "index": 177,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/InstructionList.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-InstructionListObserver-InstructionListObserver": {
+        "index": 178,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/InstructionListObserver.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-InstructionTargeter-InstructionTargeter": {
+        "index": 179,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/InstructionTargeter.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-InvokeInstruction-InvokeInstruction": {
+        "index": 180,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/InvokeInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-INVOKEINTERFACE-INVOKEINTERFACE": {
+        "index": 181,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/INVOKEINTERFACE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-INVOKESPECIAL-INVOKESPECIAL": {
+        "index": 182,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/INVOKESPECIAL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-INVOKESTATIC-INVOKESTATIC": {
+        "index": 183,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/INVOKESTATIC.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-INVOKEVIRTUAL-INVOKEVIRTUAL": {
+        "index": 184,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/INVOKEVIRTUAL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IOR-IOR": {
+        "index": 185,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IOR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IREM-IREM": {
+        "index": 186,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IREM.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IRETURN-IRETURN": {
+        "index": 187,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IRETURN.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ISHL-ISHL": {
+        "index": 188,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ISHL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ISHR-ISHR": {
+        "index": 189,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ISHR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ISTORE-ISTORE": {
+        "index": 190,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ISTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ISUB-ISUB": {
+        "index": 191,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ISUB.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IUSHR-IUSHR": {
+        "index": 192,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IUSHR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-IXOR-IXOR": {
+        "index": 193,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/IXOR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-JSR-JSR": {
+        "index": 194,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/JSR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-JsrInstruction-JsrInstruction": {
+        "index": 195,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/JsrInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-JSR_W-JSR_W": {
+        "index": 196,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/JSR_W.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-L2D-L2D": {
+        "index": 197,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/L2D.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-L2F-L2F": {
+        "index": 198,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/L2F.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-L2I-L2I": {
+        "index": 199,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/L2I.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LADD-LADD": {
+        "index": 200,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LADD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LALOAD-LALOAD": {
+        "index": 201,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LAND-LAND": {
+        "index": 202,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LAND.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LASTORE-LASTORE": {
+        "index": 203,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LCMP-LCMP": {
+        "index": 204,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LCMP.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LCONST-LCONST": {
+        "index": 205,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LCONST.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LDC-LDC": {
+        "index": 206,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LDC.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LDC2_W-LDC2_W": {
+        "index": 207,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LDC2_W.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LDC_W-LDC_W": {
+        "index": 208,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LDC_W.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LDIV-LDIV": {
+        "index": 209,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LDIV.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LineNumberGen-LineNumberGen": {
+        "index": 210,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LineNumberGen.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LLOAD-LLOAD": {
+        "index": 211,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LLOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LMUL-LMUL": {
+        "index": 212,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LMUL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LNEG-LNEG": {
+        "index": 213,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LNEG.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LoadClass-LoadClass": {
+        "index": 214,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LoadClass.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-LoadInstruction-LoadInstruction": {
+        "index": 215,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LoadInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LocalVariableGen-LocalVariableGen": {
+        "index": 216,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LocalVariableGen.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LocalVariableInstruction-LocalVariableInstruction": {
+        "index": 217,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LocalVariableInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LOOKUPSWITCH-LOOKUPSWITCH": {
+        "index": 218,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LOOKUPSWITCH.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LOR-LOR": {
+        "index": 219,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LOR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LREM-LREM": {
+        "index": 220,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LREM.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LRETURN-LRETURN": {
+        "index": 221,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LRETURN.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LSHL-LSHL": {
+        "index": 222,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LSHL.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LSHR-LSHR": {
+        "index": 223,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LSHR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LSTORE-LSTORE": {
+        "index": 224,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LSTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LSUB-LSUB": {
+        "index": 225,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LSUB.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LUSHR-LUSHR": {
+        "index": 226,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LUSHR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-LXOR-LXOR": {
+        "index": 227,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/LXOR.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-MethodGen-MethodGen": {
+        "index": 228,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/MethodGen.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-MethodObserver-MethodObserver": {
+        "index": 229,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/MethodObserver.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-MONITORENTER-MONITORENTER": {
+        "index": 230,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/MONITORENTER.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-MONITOREXIT-MONITOREXIT": {
+        "index": 231,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/MONITOREXIT.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-MULTIANEWARRAY-MULTIANEWARRAY": {
+        "index": 232,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/MULTIANEWARRAY.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-NamedAndTyped-NamedAndTyped": {
+        "index": 233,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/NamedAndTyped.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-NEW-NEW": {
+        "index": 234,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/NEW.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-NEWARRAY-NEWARRAY": {
+        "index": 235,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/NEWARRAY.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-NOP-NOP": {
+        "index": 236,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/NOP.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ObjectType-ObjectType": {
+        "index": 237,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ObjectType.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-POP-POP": {
+        "index": 238,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/POP.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-POP2-POP2": {
+        "index": 239,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/POP2.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-PopInstruction-PopInstruction": {
+        "index": 240,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/PopInstruction.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-PUSH-PUSH": {
+        "index": 241,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/PUSH.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-PushInstruction-PushInstruction": {
+        "index": 242,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/PushInstruction.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-PUTFIELD-PUTFIELD": {
+        "index": 243,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/PUTFIELD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-PUTSTATIC-PUTSTATIC": {
+        "index": 244,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/PUTSTATIC.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ReferenceType-ReferenceType": {
+        "index": 245,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ReferenceType.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-RET-RET": {
+        "index": 246,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/RET.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-RETURN-RETURN": {
+        "index": 247,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/RETURN.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ReturnaddressType-ReturnaddressType": {
+        "index": 248,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ReturnaddressType.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-ReturnInstruction-ReturnInstruction": {
+        "index": 249,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/ReturnInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-SALOAD-SALOAD": {
+        "index": 250,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/SALOAD.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-SASTORE-SASTORE": {
+        "index": 251,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/SASTORE.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-Select-Select": {
+        "index": 252,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/Select.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-SIPUSH-SIPUSH": {
+        "index": 253,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/SIPUSH.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-StackConsumer-StackConsumer": {
+        "index": 254,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/StackConsumer.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-StackInstruction-StackInstruction": {
+        "index": 255,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/StackInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-StackProducer-StackProducer": {
+        "index": 256,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/StackProducer.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-StoreInstruction-StoreInstruction": {
+        "index": 257,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/StoreInstruction.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-SWAP-SWAP": {
+        "index": 258,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/SWAP.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-SWITCH-SWITCH": {
+        "index": 259,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/SWITCH.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-TABLESWITCH-TABLESWITCH": {
+        "index": 260,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/TABLESWITCH.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-TargetLostException-TargetLostException": {
+        "index": 261,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/TargetLostException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-Type-Type": {
+        "index": 262,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/Type.java",
+        "type": "class"
+    },
+    "org.apache.bcel.generic-TypedInstruction-TypedInstruction": {
+        "index": 263,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/TypedInstruction.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-UnconditionalBranch-UnconditionalBranch": {
+        "index": 264,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/UnconditionalBranch.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-VariableLengthInstruction-VariableLengthInstruction": {
+        "index": 265,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/VariableLengthInstruction.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.generic-Visitor-Visitor": {
+        "index": 266,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/generic/Visitor.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.util-AttributeHTML-AttributeHTML": {
+        "index": 267,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/AttributeHTML.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-BCELComparator-BCELComparator": {
+        "index": 268,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/BCELComparator.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.util-BCELFactory-BCELFactory": {
+        "index": 269,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/BCELFactory.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-BCELifier-BCELifier": {
+        "index": 270,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/BCELifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ByteSequence-ByteSequence": {
+        "index": 271,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ByteSequence.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-Class2HTML-Class2HTML": {
+        "index": 272,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/Class2HTML.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ClassLoader-ClassLoader": {
+        "index": 273,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ClassLoader.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ClassLoaderRepository-ClassLoaderRepository": {
+        "index": 274,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ClassLoaderRepository.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ClassPath-ClassPath": {
+        "index": 275,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ClassPath.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ClassQueue-ClassQueue": {
+        "index": 276,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ClassQueue.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ClassSet-ClassSet": {
+        "index": 277,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ClassSet.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ClassStack-ClassStack": {
+        "index": 278,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ClassStack.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ClassVector-ClassVector": {
+        "index": 279,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ClassVector.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-CodeHTML-CodeHTML": {
+        "index": 280,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/CodeHTML.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-ConstantHTML-ConstantHTML": {
+        "index": 281,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/ConstantHTML.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-InstructionFinder-InstructionFinder": {
+        "index": 282,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/InstructionFinder.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-JavaWrapper-JavaWrapper": {
+        "index": 283,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/JavaWrapper.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-MethodHTML-MethodHTML": {
+        "index": 284,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/MethodHTML.java",
+        "type": "class"
+    },
+    "org.apache.bcel.util-Repository-Repository": {
+        "index": 285,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/Repository.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.util-SyntheticRepository-SyntheticRepository": {
+        "index": 286,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/util/SyntheticRepository.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-GraphicalVerifier-GraphicalVerifier": {
+        "index": 287,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/GraphicalVerifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-NativeVerifier-NativeVerifier": {
+        "index": 288,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/NativeVerifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-PassVerifier-PassVerifier": {
+        "index": 289,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/PassVerifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-TransitiveHull-TransitiveHull": {
+        "index": 290,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/TransitiveHull.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-VerificationResult-VerificationResult": {
+        "index": 291,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/VerificationResult.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-Verifier-Verifier": {
+        "index": 292,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/Verifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-VerifierAppFrame-VerifierAppFrame": {
+        "index": 293,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/VerifierAppFrame.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-VerifierFactory-VerifierFactory": {
+        "index": 294,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/VerifierFactory.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-VerifierFactoryListModel-VerifierFactoryListModel": {
+        "index": 295,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/VerifierFactoryListModel.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier-VerifierFactoryObserver-VerifierFactoryObserver": {
+        "index": 296,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/VerifierFactoryObserver.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.verifier-VerifyDialog-VerifyDialog": {
+        "index": 297,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/VerifyDialog.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-AssertionViolatedException-AssertionViolatedException": {
+        "index": 298,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/AssertionViolatedException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-ClassConstraintException-ClassConstraintException": {
+        "index": 299,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/ClassConstraintException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-CodeConstraintException-CodeConstraintException": {
+        "index": 300,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/CodeConstraintException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-InvalidMethodException-InvalidMethodException": {
+        "index": 301,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/InvalidMethodException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-LinkingConstraintException-LinkingConstraintException": {
+        "index": 302,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/LinkingConstraintException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-LoadingException-LoadingException": {
+        "index": 303,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/LoadingException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-LocalVariableInfoInconsistentException-LocalVariableInfoInconsistentException": {
+        "index": 304,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/LocalVariableInfoInconsistentException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-StaticCodeConstraintException-StaticCodeConstraintException": {
+        "index": 305,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/StaticCodeConstraintException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-StaticCodeInstructionConstraintException-StaticCodeInstructionConstraintException": {
+        "index": 306,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/StaticCodeInstructionConstraintException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-StaticCodeInstructionOperandConstraintException-StaticCodeInstructionOperandConstraintException": {
+        "index": 307,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/StaticCodeInstructionOperandConstraintException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-StructuralCodeConstraintException-StructuralCodeConstraintException": {
+        "index": 308,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/StructuralCodeConstraintException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-Utility-Utility": {
+        "index": 309,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/Utility.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-VerificationException-VerificationException": {
+        "index": 310,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/VerificationException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.exc-VerifierConstraintViolatedException-VerifierConstraintViolatedException": {
+        "index": 311,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/exc/VerifierConstraintViolatedException.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-DOUBLE_Upper-DOUBLE_Upper": {
+        "index": 312,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/DOUBLE_Upper.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-IntList-IntList": {
+        "index": 313,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/IntList.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-LocalVariableInfo-LocalVariableInfo": {
+        "index": 314,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/LocalVariableInfo.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-LocalVariablesInfo-LocalVariablesInfo": {
+        "index": 315,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/LocalVariablesInfo.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-LONG_Upper-LONG_Upper": {
+        "index": 316,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/LONG_Upper.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-Pass1Verifier-Pass1Verifier": {
+        "index": 317,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/Pass1Verifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-Pass2Verifier-Pass2Verifier": {
+        "index": 318,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/Pass2Verifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-Pass3aVerifier-Pass3aVerifier": {
+        "index": 319,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/Pass3aVerifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.statics-StringRepresentation-StringRepresentation": {
+        "index": 320,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/statics/StringRepresentation.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-ControlFlowGraph-ControlFlowGraph": {
+        "index": 321,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/ControlFlowGraph.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-ExceptionHandler-ExceptionHandler": {
+        "index": 322,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/ExceptionHandler.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-ExceptionHandlers-ExceptionHandlers": {
+        "index": 323,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/ExceptionHandlers.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-ExecutionVisitor-ExecutionVisitor": {
+        "index": 324,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/ExecutionVisitor.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-Frame-Frame": {
+        "index": 325,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/Frame.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-GenericArray-GenericArray": {
+        "index": 326,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/GenericArray.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-InstConstraintVisitor-InstConstraintVisitor": {
+        "index": 327,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/InstConstraintVisitor.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-InstructionContext-InstructionContext": {
+        "index": 328,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/InstructionContext.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.verifier.structurals-LocalVariables-LocalVariables": {
+        "index": 329,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/LocalVariables.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-OperandStack-OperandStack": {
+        "index": 330,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/OperandStack.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-Pass3bVerifier-Pass3bVerifier": {
+        "index": 331,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/Pass3bVerifier.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-Subroutine-Subroutine": {
+        "index": 332,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/Subroutine.java",
+        "type": "interface"
+    },
+    "org.apache.bcel.verifier.structurals-Subroutines-Subroutines": {
+        "index": 333,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/Subroutines.java",
+        "type": "class"
+    },
+    "org.apache.bcel.verifier.structurals-UninitializedObjectType-UninitializedObjectType": {
+        "index": 334,
+        "path": "C:/Users/98910/Desktop/src/benchmark/bcel-5.2/src/java/org/apache/bcel/verifier/structurals/UninitializedObjectType.java",
+        "type": "class"
+    }
+}

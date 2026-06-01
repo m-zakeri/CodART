@@ -66,7 +66,7 @@ class Design:
         df['closeness_centrality'] = [sum(nx.closeness_centrality(G).values()) / len(G)]
         df['betweenness_centrality'] = [sum(nx.betweenness_centrality(G).values()) / len(G)]
         df['katz_centrality'] = [sum(nx.katz_centrality(G).values()) / len(G)]
-        df['eigenvector_centrality'] = [sum(nx.eigenvector_centrality_numpy(G).values()) / len(G)]
+        # df['eigenvector_centrality'] = [sum(nx.eigenvector_centrality_numpy(G).values()) / len(G)]
         df['harmonic_centrality'] = [sum(nx.harmonic_centrality(G).values()) / len(G)]
         # df['percolation_centrality'] = sum(nx.percolation_centrality(G, attribute=None).values()) / len(G)
         df['current_flow_closeness_centrality'] = [
@@ -97,13 +97,14 @@ class Design:
         return z
 
 def extract_design_metrics():
-    mdg_path = 'mdgs_remained/'
+    mdg_path = 'C:/Users/98910/Desktop/test_ECG2/mdgs_remained/'
     files = [f for f in os.listdir(mdg_path) if os.path.isfile(os.path.join(mdg_path, f))]
     z = 0
     for f in files:
         print(f'processing understand db file {f}:')
         mdg = Design(mdg_path + f, )
         df1 = mdg.extract_statistics(project_name=f)
+        os.makedirs('dataset', exist_ok=True)
         df1.to_csv(f'dataset/{f}', index=False)
 
 

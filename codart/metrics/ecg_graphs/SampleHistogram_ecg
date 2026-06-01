@@ -1,0 +1,88 @@
+digraph {
+	subgraph "cluster_SampleHistogram.SampleHistogram(double low,double high,double width)" {
+		label="SampleHistogram(double low,double high,double width)" style=dashed
+		"SampleHistogram.SampleHistogram(double low,double high,double width)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleHistogram.SampleHistogram(double low,double high,double width)_SampleStatistic.x3" [label=x3 fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.SampleHistogram(double low,double high,double width)" -> "SampleHistogram.SampleHistogram(double low,double high,double width)_SampleStatistic.x3" [color=orange style=solid]
+		"SampleHistogram.SampleHistogram(double low,double high,double width)_SampleHistogram.howManyBuckets" [label=howManyBuckets fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.SampleHistogram(double low,double high,double width)" -> "SampleHistogram.SampleHistogram(double low,double high,double width)_SampleHistogram.howManyBuckets" [color=orange style=solid]
+		"SampleHistogram.SampleHistogram(double low,double high,double width)_SampleHistogram.bucketLimit" [label=bucketLimit fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.SampleHistogram(double low,double high,double width)" -> "SampleHistogram.SampleHistogram(double low,double high,double width)_SampleHistogram.bucketLimit" [color=orange style=solid]
+		"SampleHistogram.SampleHistogram(double low,double high,double width)_SampleHistogram.bucketCount" [label=bucketCount fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.SampleHistogram(double low,double high,double width)" -> "SampleHistogram.SampleHistogram(double low,double high,double width)_SampleHistogram.bucketCount" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleHistogram.operatorPlusEquals(double value)" {
+		label="operatorPlusEquals(double value)" style=dashed
+		"SampleHistogram.operatorPlusEquals(double value)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleHistogram.operatorPlusEquals(double value)_SampleHistogram.howManyBuckets" [label=howManyBuckets fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.operatorPlusEquals(double value)" -> "SampleHistogram.operatorPlusEquals(double value)_SampleHistogram.howManyBuckets" [color=orange style=solid]
+		"SampleHistogram.operatorPlusEquals(double value)_SampleHistogram.bucketCount" [label=bucketCount fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.operatorPlusEquals(double value)" -> "SampleHistogram.operatorPlusEquals(double value)_SampleHistogram.bucketCount" [color=orange style=solid]
+		"SampleHistogram.operatorPlusEquals(double value)_SampleHistogram.bucketLimit" [label=bucketLimit fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.operatorPlusEquals(double value)" -> "SampleHistogram.operatorPlusEquals(double value)_SampleHistogram.bucketLimit" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)" [label="operatorPlusEquals(double value)" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleHistogram.operatorPlusEquals(double value)" -> "SampleStatistic.operatorPlusEquals(double value)" [color=blue style=solid]
+	}
+	subgraph "cluster_SampleStatistic.operatorPlusEquals(double value)'" {
+		label="operatorPlusEquals(double value)'" style=dashed
+		"SampleStatistic.operatorPlusEquals(double value)'" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.minValue" [label=minValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)'" -> "SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.minValue" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.minValue" [label=minValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)'" -> "SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.minValue" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.x" [label=x fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)'" -> "SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.x" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)'" -> "SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.maxValue" [label=maxValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)'" -> "SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.maxValue" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.x2" [label=x2 fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)'" -> "SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.x2" [color=orange style=solid]
+		"SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.maxValue" [label=maxValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.operatorPlusEquals(double value)'" -> "SampleStatistic.operatorPlusEquals(double value)'_SampleStatistic.maxValue" [color=orange style=solid]
+	}
+	subgraph "cluster_SampleHistogram.similarSamples(double d)" {
+		label="similarSamples(double d)" style=dashed
+		"SampleHistogram.similarSamples(double d)" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleHistogram.similarSamples(double d)_SampleHistogram.bucketLimit" [label=bucketLimit fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.similarSamples(double d)" -> "SampleHistogram.similarSamples(double d)_SampleHistogram.bucketLimit" [color=orange style=solid]
+		"SampleHistogram.printBuckets()" [label="printBuckets()" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleHistogram.similarSamples(double d)" -> "SampleHistogram.printBuckets()" [color=blue style=solid]
+	}
+	subgraph "cluster_SampleHistogram.printBuckets()" {
+		label="printBuckets()" style=dashed
+		"SampleHistogram.printBuckets()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleHistogram.printBuckets()_SampleHistogram.howManyBuckets" [label=howManyBuckets fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.printBuckets()" -> "SampleHistogram.printBuckets()_SampleHistogram.howManyBuckets" [color=orange style=solid]
+		"SampleHistogram.printBuckets()_SampleHistogram.bucketLimit" [label=bucketLimit fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.printBuckets()" -> "SampleHistogram.printBuckets()_SampleHistogram.bucketLimit" [color=orange style=solid]
+		"SampleHistogram.printBuckets()_SampleHistogram.bucketCount" [label=bucketCount fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.printBuckets()" -> "SampleHistogram.printBuckets()_SampleHistogram.bucketCount" [color=orange style=solid]
+		"SampleStatistic.reset()" [label="reset()" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleHistogram.printBuckets()" -> "SampleStatistic.reset()" [color=blue style=solid]
+	}
+	subgraph "cluster_SampleHistogram.reset()" {
+		label="reset()" style=dashed
+		"SampleHistogram.reset()" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleHistogram.reset()_SampleHistogram.howManyBuckets" [label=howManyBuckets fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.reset()" -> "SampleHistogram.reset()_SampleHistogram.howManyBuckets" [color=orange style=solid]
+		"SampleHistogram.reset()_SampleHistogram.bucketCount" [label=bucketCount fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleHistogram.reset()" -> "SampleHistogram.reset()_SampleHistogram.bucketCount" [color=orange style=solid]
+		"SampleStatistic.reset()" [label="reset()" fillcolor=lightblue fixedsize=true fontsize=10 height=2 shape=circle style=filled width=2]
+		"SampleHistogram.reset()" -> "SampleStatistic.reset()" [color=blue style=solid]
+	}
+	subgraph "cluster_SampleStatistic.reset()'" {
+		label="reset()'" style=dashed
+		"SampleStatistic.reset()'" [label="" fillcolor=lightblue fixedsize=true height=1 shape=circle style=filled width=1]
+		"SampleStatistic.reset()'_SampleStatistic.minValue" [label=minValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()'" -> "SampleStatistic.reset()'_SampleStatistic.minValue" [color=orange style=solid]
+		"SampleStatistic.reset()'_SampleStatistic.x" [label=x fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()'" -> "SampleStatistic.reset()'_SampleStatistic.x" [color=orange style=solid]
+		"SampleStatistic.reset()'_SampleStatistic.n" [label=n fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()'" -> "SampleStatistic.reset()'_SampleStatistic.n" [color=orange style=solid]
+		"SampleStatistic.reset()'_SampleStatistic.x2" [label=x2 fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()'" -> "SampleStatistic.reset()'_SampleStatistic.x2" [color=orange style=solid]
+		"SampleStatistic.reset()'_SampleStatistic.maxValue" [label=maxValue fillcolor=lightgreen fixedsize=true fontsize=10 height=1.2 shape=box style=filled width=1.2]
+		"SampleStatistic.reset()'" -> "SampleStatistic.reset()'_SampleStatistic.maxValue" [color=orange style=solid]
+	}
+}

@@ -26,8 +26,11 @@ __version__ = '0.2.1'
 __author__ = 'Morteza Zakeri'
 
 import os
+import sys
 from pathlib import Path
 import networkx as nx
+os.add_dll_directory("C:\\Program Files\\SciTools\\bin\\pc-win64\\")
+sys.path.append("C:\\Program Files\\SciTools\\bin\\pc-win64\\python")
 
 try:
     import understand as und
@@ -620,8 +623,8 @@ def main(udb_path, file_path, source_class, moved_fields, moved_methods, *args, 
 # Tests
 if __name__ == "__main__":
     main(
-        udb_path="D:/Dev/JavaSample/JavaSample/JavaSample.und",
-        file_path="D:/Dev/JavaSample/JavaSample/src/extract_class/Person.java",
+        udb_path="C:/Users/98910/Desktop/rrrr/ll/ll.und",
+        file_path="C:/Users/98910/Desktop/rrrr/ll/Person.java",
         source_class="Person",
         moved_fields=['officeAreaCode', 'officeNumber', ],
         moved_methods=['getTelephoneNumber', ],

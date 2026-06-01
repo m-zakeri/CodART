@@ -91,7 +91,7 @@ class PullUpMethodIdentification:
         """
         Given a Java file, this function will use ANTLR to parse the file and extract method names, bodies, and classes.
         """
-        with open(file_path, 'r', encoding='utf-8') as file:
+        with open(file_path, 'r', encoding='utf-8', errors="ignore") as file:
             content = file.read()
 
         input_stream = InputStream(content)
@@ -504,7 +504,7 @@ def main(udb_path: str, children_classes: list, method_name: str):
 
 # Tests
 if __name__ == '__main__':
-    path = "C:/Users/98910/Desktop/test"
+    path = "C:/Users/98910/Desktop/pull-up-method-example"
     identifier = PullUpMethodIdentification(directory_path=path)
     duplicate_methods = identifier.find_duplicate_methods_in_directory()
     udb_path = create_understand_database(path + '/refactored', path + '/refactored')

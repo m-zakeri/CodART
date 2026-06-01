@@ -22,12 +22,16 @@ __author__ = 'Morteza Zakeri'
 
 import os
 import re
+import sys
 from collections import defaultdict
 
 import pandas
 import networkx as nx
 import networkx.algorithms.community as nx_comm
 import pandas as pd
+
+os.add_dll_directory("C:\\Program Files\\SciTools\\bin\\pc-win64\\")
+sys.path.append("C:\\Program Files\\SciTools\\bin\\pc-win64\\python")
 
 import understand
 
@@ -111,7 +115,7 @@ def main(project_db_path=None, project_name=None, initial_value=1.0):
     """
 
     # csv_path = os.path.abspath('../metrics/mdg/MDG.csv')
-    csv_path = os.path.join(os.path.dirname(__file__), f'mdg_production_code/{project_name}_MDG.csv')
+    csv_path = os.path.join(os.path.dirname(__file__), f'mdg/{project_name}_MDG.csv')
     export_understand_dependencies_csv(
         csv_path=csv_path,
         db_path=project_db_path
@@ -143,5 +147,5 @@ def compute_all_modularity(udbs_path):
 
 # Test module
 if __name__ == '__main__':
-    udbs_path_ = 'D:/AnacondaProjects/iust_start/testability/sf110_without_test/'
+    udbs_path_ = 'C:/Users/98910/projects/udb/'
     compute_all_modularity(udbs_path_)

@@ -1,0 +1,2 @@
+best_parameters_development_set,best_score_development_set,best_score_test_set:
+"{'activation': 'tanh', 'hidden_layer_sizes': (512, 256, 100), 'max_iter': 50, 'solver': 'adam'}",-0.19221182352213864,-0.20098249262205575

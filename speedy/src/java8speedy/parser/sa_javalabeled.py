@@ -9,8 +9,8 @@ from antlr4 import InputStream, CommonTokenStream, Token
 from antlr4.tree.Tree import ParseTree
 from antlr4.error.ErrorListener import ErrorListener
 
-from .JavaLabeledParser import JavaLabeledParser
-from .JavaLabeledLexer import JavaLabeledLexer
+from speedy.src.java8speedy.parser.JavaLabeledParser import JavaLabeledParser
+from speedy.src.java8speedy.parser.JavaLabeledLexer import JavaLabeledLexer
 
 #-------------------------------------------------------------------------------
 # User API
@@ -89,7 +89,7 @@ def parse(stream:InputStream, entry_rule_name:str, sa_err_listener:SA_ErrorListe
 #-------------------------------------------------------------------------------
 
 try:
-    from . import sa_javalabeled_cpp_parser
+    from speedy.src.java8speedy.parser import sa_javalabeled_cpp_parser
 except ImportError:
     USE_CPP_IMPLEMENTATION = False
 

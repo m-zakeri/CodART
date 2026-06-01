@@ -1,0 +1,341 @@
+{
+    "SampleHistogram": {
+        "M(C)": [
+            "SampleHistogram.SampleHistogram(double low,double high,double width)",
+            "SampleHistogram.operatorPlusEquals(double value)",
+            "SampleStatistic.operatorPlusEquals(double value)'",
+            "SampleHistogram.similarSamples(double d)",
+            "SampleHistogram.printBuckets()",
+            "SampleHistogram.reset()",
+            "SampleStatistic.reset()'"
+        ],
+        "F(C)": [
+            "SampleStatistic.x3",
+            "SampleStatistic.maxValue",
+            "SampleStatistic.minValue",
+            "SampleStatistic.n",
+            "SampleStatistic.x",
+            "SampleStatistic.x2",
+            "SampleHistogram.SAMPLE_HISTOGRAM_MAXIMUM",
+            "SampleHistogram.SAMPLE_HISTOGRAM_MINIMUM",
+            "SampleHistogram.bucketCount",
+            "SampleHistogram.bucketLimit",
+            "SampleHistogram.howManyBuckets"
+        ],
+        "Emf": [
+            [
+                "SampleStatistic.operatorPlusEquals(double value)'",
+                "SampleStatistic.minValue",
+                "o"
+            ],
+            [
+                "SampleStatistic.reset()'",
+                "SampleStatistic.minValue",
+                "t"
+            ],
+            [
+                "SampleHistogram.similarSamples(double d)",
+                "SampleHistogram.bucketLimit",
+                "o"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)'",
+                "SampleStatistic.minValue",
+                "t"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)'",
+                "SampleStatistic.x",
+                "t"
+            ],
+            [
+                "SampleStatistic.reset()'",
+                "SampleStatistic.x",
+                "t"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)'",
+                "SampleStatistic.n",
+                "t"
+            ],
+            [
+                "SampleStatistic.reset()'",
+                "SampleStatistic.n",
+                "t"
+            ],
+            [
+                "SampleHistogram.printBuckets()",
+                "SampleHistogram.howManyBuckets",
+                "o"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)'",
+                "SampleStatistic.maxValue",
+                "o"
+            ],
+            [
+                "SampleHistogram.reset()",
+                "SampleHistogram.howManyBuckets",
+                "o"
+            ],
+            [
+                "SampleStatistic.reset()'",
+                "SampleStatistic.x2",
+                "t"
+            ],
+            [
+                "SampleHistogram.printBuckets()",
+                "SampleHistogram.bucketLimit",
+                "o"
+            ],
+            [
+                "SampleHistogram.printBuckets()",
+                "SampleHistogram.bucketCount",
+                "o"
+            ],
+            [
+                "SampleHistogram.operatorPlusEquals(double value)",
+                "SampleHistogram.howManyBuckets",
+                "o"
+            ],
+            [
+                "SampleHistogram.operatorPlusEquals(double value)",
+                "SampleHistogram.bucketCount",
+                "o"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)'",
+                "SampleStatistic.x2",
+                "t"
+            ],
+            [
+                "SampleStatistic.reset()'",
+                "SampleStatistic.maxValue",
+                "t"
+            ],
+            [
+                "SampleHistogram.SampleHistogram(double low,double high,double width)",
+                "SampleStatistic.x3",
+                "c"
+            ],
+            [
+                "SampleHistogram.reset()",
+                "SampleHistogram.bucketCount",
+                "o"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)'",
+                "SampleStatistic.maxValue",
+                "t"
+            ],
+            [
+                "SampleHistogram.operatorPlusEquals(double value)",
+                "SampleHistogram.bucketLimit",
+                "o"
+            ],
+            [
+                "SampleHistogram.SampleHistogram(double low,double high,double width)",
+                "SampleHistogram.howManyBuckets",
+                "c"
+            ],
+            [
+                "SampleHistogram.SampleHistogram(double low,double high,double width)",
+                "SampleHistogram.bucketLimit",
+                "c"
+            ],
+            [
+                "SampleHistogram.SampleHistogram(double low,double high,double width)",
+                "SampleHistogram.bucketCount",
+                "c"
+            ]
+        ],
+        "Emm": [
+            [
+                "SampleHistogram.operatorPlusEquals(double value)",
+                "SampleStatistic.operatorPlusEquals(double value)"
+            ],
+            [
+                "SampleHistogram.similarSamples(double d)",
+                "SampleHistogram.printBuckets()"
+            ],
+            [
+                "SampleHistogram.reset()",
+                "SampleStatistic.reset()"
+            ],
+            [
+                "SampleHistogram.printBuckets()",
+                "SampleStatistic.reset()"
+            ]
+        ]
+    },
+    "SampleStatistic": {
+        "M(C)": [
+            "SampleStatistic.SampleStatistic()",
+            "SampleStatistic.reset()",
+            "SampleStatistic.operatorPlusEquals(double value)",
+            "SampleStatistic.samples()",
+            "SampleStatistic.mean()",
+            "SampleStatistic.variance()",
+            "SampleStatistic.stdDev()",
+            "SampleStatistic.min()",
+            "SampleStatistic.max()",
+            "SampleStatistic.confidence(int pPercentage)",
+            "SampleStatistic.confidence(double pValue)",
+            "SampleStatistic.defaultErrorHandler(String msg)",
+            "SampleStatistic.setErrorHandler(java.util.function.Consumer<String> newHandler)",
+            "SampleStatistic.error(String msg)",
+            "SampleStatistic.tValue(double p,int df)"
+        ],
+        "F(C)": [
+            "SampleStatistic.x3",
+            "SampleStatistic.maxValue",
+            "SampleStatistic.minValue",
+            "SampleStatistic.n",
+            "SampleStatistic.x",
+            "SampleStatistic.x2"
+        ],
+        "Emf": [
+            [
+                "SampleStatistic.variance()",
+                "SampleStatistic.x",
+                "o"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)",
+                "SampleStatistic.n",
+                "t"
+            ],
+            [
+                "SampleStatistic.variance()",
+                "SampleStatistic.n",
+                "o"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)",
+                "SampleStatistic.x2",
+                "t"
+            ],
+            [
+                "SampleStatistic.variance()",
+                "SampleStatistic.x2",
+                "o"
+            ],
+            [
+                "SampleStatistic.mean()",
+                "SampleStatistic.n",
+                "o"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)",
+                "SampleStatistic.maxValue",
+                "o"
+            ],
+            [
+                "SampleStatistic.confidence(int pPercentage)",
+                "SampleStatistic.n",
+                "o"
+            ],
+            [
+                "SampleStatistic.mean()",
+                "SampleStatistic.x",
+                "o"
+            ],
+            [
+                "SampleStatistic.stdDev()",
+                "SampleStatistic.n",
+                "o"
+            ],
+            [
+                "SampleStatistic.reset()",
+                "SampleStatistic.minValue",
+                "t"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)",
+                "SampleStatistic.maxValue",
+                "t"
+            ],
+            [
+                "SampleStatistic.max()",
+                "SampleStatistic.maxValue",
+                "r"
+            ],
+            [
+                "SampleStatistic.reset()",
+                "SampleStatistic.x",
+                "t"
+            ],
+            [
+                "SampleStatistic.min()",
+                "SampleStatistic.minValue",
+                "r"
+            ],
+            [
+                "SampleStatistic.reset()",
+                "SampleStatistic.n",
+                "t"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)",
+                "SampleStatistic.minValue",
+                "o"
+            ],
+            [
+                "SampleStatistic.reset()",
+                "SampleStatistic.x2",
+                "t"
+            ],
+            [
+                "SampleStatistic.samples()",
+                "SampleStatistic.n",
+                "r"
+            ],
+            [
+                "SampleStatistic.reset()",
+                "SampleStatistic.maxValue",
+                "t"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)",
+                "SampleStatistic.minValue",
+                "t"
+            ],
+            [
+                "SampleStatistic.confidence(double pValue)",
+                "SampleStatistic.n",
+                "o"
+            ],
+            [
+                "SampleStatistic.operatorPlusEquals(double value)",
+                "SampleStatistic.x",
+                "t"
+            ]
+        ],
+        "Emm": [
+            [
+                "SampleStatistic.confidence(double pValue)",
+                "SampleStatistic.stdDev()"
+            ],
+            [
+                "SampleStatistic.confidence(int pPercentage)",
+                "SampleStatistic.tValue(double p,int df)"
+            ],
+            [
+                "SampleStatistic.SampleStatistic()",
+                "SampleStatistic.reset()"
+            ],
+            [
+                "SampleStatistic.confidence(int pPercentage)",
+                "SampleStatistic.stdDev()"
+            ],
+            [
+                "SampleStatistic.confidence(double pValue)",
+                "SampleStatistic.tValue(double p,int df)"
+            ],
+            [
+                "SampleStatistic.stdDev()",
+                "SampleStatistic.variance()"
+            ]
+        ]
+    }
+}

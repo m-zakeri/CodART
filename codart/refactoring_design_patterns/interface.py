@@ -49,37 +49,99 @@ class InterfaceInfoListener(JavaParserLabeledListener):
         if self.__depth == 0:
             self.current_class = None
 
+    # def enterMethodDeclaration(self, ctx: JavaParserLabeled.MethodDeclarationContext):
+    #     if self.current_class == self.class_name:
+    #         number_of_annotation_modifiers = 0
+    #         can_add_to_interface = False
+    #         if len(ctx.parentCtx.parentCtx.modifier()) == 0:
+    #             can_add_to_interface = True
+    #         else:
+    #             for modifier in ctx.parentCtx.parentCtx.modifier():
+    #
+    #                 if modifier.classOrInterfaceModifier() is not None:
+    #                     if modifier.classOrInterfaceModifier().annotation() is not None:
+    #                         number_of_annotation_modifiers += 1
+    #                     if modifier.classOrInterfaceModifier().getText() == 'public':
+    #                         can_add_to_interface = True
+    #                         break
+    #
+    #         if len(ctx.parentCtx.parentCtx.modifier()) == number_of_annotation_modifiers:
+    #             can_add_to_interface = True
+    #
+    #         if ctx.IDENTIFIER().getText() == 'main':
+    #             can_add_to_interface = False
+    #
+    #         if can_add_to_interface:
+    #             method = {'name': ctx.IDENTIFIER().getText(), 'return_type': ctx.typeTypeOrVoid().getText(),
+    #                       'formal_parameters': []}
+    #             if ctx.formalParameters().formalParameterList() is not None:
+    #                 for f in ctx.formalParameters().formalParameterList().formalParameter():
+    #                     _type = f.typeType().getText()
+    #                     identifier = f.variableDeclaratorId().getText()
+    #                     method['formal_parameters'].append([_type, identifier])
+    #             self.interface_info['methods'].append(method)
+
     def enterMethodDeclaration(self, ctx: JavaParserLabeled.MethodDeclarationContext):
-        if self.current_class == self.class_name:
-            number_of_annotation_modifiers = 0
+        if self.current_class != self.class_name:
+            return
+
+        number_of_annotation_modifiers = 0
+        can_add_to_interface = False
+
+        # --- safe retrieval of modifiers ---
+        modifiers_ctx = None
+        current = ctx.parentCtx
+        while current is not None:
+            if hasattr(current, "modifier"):
+                modifiers_ctx = current.modifier()
+                break
+            current = getattr(current, "parentCtx", None)
+
+        if modifiers_ctx is None or len(modifiers_ctx) == 0:
+            can_add_to_interface = True
+        else:
+            for modifier in modifiers_ctx:
+                cim = modifier.classOrInterfaceModifier()
+                if cim is not None:
+                    if cim.annotation() is not None:
+                        number_of_annotation_modifiers += 1
+                    if cim.getText() == 'public':
+                        can_add_to_interface = True
+                        break
+            if len(modifiers_ctx) == number_of_annotation_modifiers:
+                can_add_to_interface = True
+
+        if ctx.IDENTIFIER().getText() == 'main':
             can_add_to_interface = False
-            if len(ctx.parentCtx.parentCtx.modifier()) == 0:
-                can_add_to_interface = True
-            else:
-                for modifier in ctx.parentCtx.parentCtx.modifier():
 
-                    if modifier.classOrInterfaceModifier() is not None:
-                        if modifier.classOrInterfaceModifier().annotation() is not None:
-                            number_of_annotation_modifiers += 1
-                        if modifier.classOrInterfaceModifier().getText() == 'public':
-                            can_add_to_interface = True
-                            break
+        # --- collect method info ---
+        if can_add_to_interface:
+            method = {
+                'name': ctx.IDENTIFIER().getText(),
+                'return_type': ctx.typeTypeOrVoid().getText(),
+                'formal_parameters': []
+            }
 
-            if len(ctx.parentCtx.parentCtx.modifier()) == number_of_annotation_modifiers:
-                can_add_to_interface = True
+            fpl = ctx.formalParameters().formalParameterList()
+            if fpl is not None:
 
-            if ctx.IDENTIFIER().getText() == 'main':
-                can_add_to_interface = False
+                # 1️⃣ normal parameters
+                if hasattr(fpl, "formalParameter"):
+                    for fp in fpl.formalParameter():
+                        method['formal_parameters'].append([
+                            fp.typeType().getText(),
+                            fp.variableDeclaratorId().getText()
+                        ])
 
-            if can_add_to_interface:
-                method = {'name': ctx.IDENTIFIER().getText(), 'return_type': ctx.typeTypeOrVoid().getText(),
-                          'formal_parameters': []}
-                if ctx.formalParameters().formalParameterList() is not None:
-                    for f in ctx.formalParameters().formalParameterList().formalParameter():
-                        _type = f.typeType().getText()
-                        identifier = f.variableDeclaratorId().getText()
-                        method['formal_parameters'].append([_type, identifier])
-                self.interface_info['methods'].append(method)
+                # 2️⃣ varargs parameter (lastFormalParameter)
+                if hasattr(fpl, "lastFormalParameter") and fpl.lastFormalParameter() is not None:
+                    lfp = fpl.lastFormalParameter()
+                    method['formal_parameters'].append([
+                        lfp.typeType().getText(),
+                        lfp.variableDeclaratorId().getText()
+                    ])
+
+            self.interface_info['methods'].append(method)
 
     def get_interface_info(self):
         self.interface_info['package'] = self.__package

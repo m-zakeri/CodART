@@ -103,8 +103,8 @@ class EncapsulateFiledRefactoringListener(JavaParserLabeledListener):
                         from_idx=ctx.parentCtx.parentCtx.modifier(0).start.tokenIndex,
                         to_idx=ctx.parentCtx.parentCtx.modifier(0).stop.tokenIndex,
                         text='private')
-                else:
-                    return
+                # else:
+                #     return
 
                 for c in ctx.parentCtx.parentCtx.parentCtx.classBodyDeclaration():
                     try:

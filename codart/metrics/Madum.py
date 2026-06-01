@@ -860,7 +860,7 @@ class MatrixProcessor:
 
 def main():
     # Part 1: ECG Extraction
-    path = "C:/Users/98910/Desktop/mad"
+    path = "F:/my-refactoring/35_corina"
     udb_path = create_understand_database(path, path)
     output_file = "ecg_output_with_categories.json"
     output_folder = "ecg_graphs"

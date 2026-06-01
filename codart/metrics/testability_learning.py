@@ -38,6 +38,7 @@ import os
 import math
 import datetime
 
+import numpy as np
 import pandas as pd
 import joblib
 from joblib import dump, load
@@ -110,7 +111,10 @@ class Regression(object):
                                                                                      multioutput='variance_weighted')]
         df['mean_absolute_error'] = [mean_absolute_error(y_true, y_pred)]
         df['mean_squared_error_MSE'] = [mean_squared_error(y_true, y_pred)]
-        df['mean_squared_error_RMSE'] = [mean_squared_error(y_true, y_pred, squared=False)]
+        mse = mean_squared_error(y_true, y_pred)
+        rmse = np.sqrt(mse)
+        df['mean_squared_error_RMSE'] = [rmse]
+        # df['mean_squared_error_RMSE'] = [mean_squared_error(y_true, y_pred, squared=False)]
         df['median_absolute_error'] = [median_absolute_error(y_true, y_pred)]
 
         if min(y_pred) >= 0:
@@ -299,8 +303,8 @@ def create_testability_dataset_with_only_important_metrics():
 
 
 def create_testability_dataset_with_only_10_important_metrics():
-    df_path = r'data_model/DS07610.csv'
-    df_new_path = r'data_model/DS07710.csv'
+    df_path = r'data_model/DS07410.csv'
+    df_new_path = r'data_model/DS07510.csv'
     df = pd.read_csv(df_path, delimiter=',', index_col=False)
     df.drop(columns=['CSORD_CountDeclClassMethod', 'CSLEX_NumberOfNewStatements',
                      'CSLEX_NumberOfReturnAndPrintStatements', 'CSORD_NumberOfClassConstructors',
@@ -309,7 +313,7 @@ def create_testability_dataset_with_only_10_important_metrics():
 
 
 def main():
-    train_dateset_g7(ds_number=7)
+    train_dateset_g7(ds_number=5)
     # create_testability_dataset_with_only_important_metrics()
     # create_testability_dataset_with_only_10_important_metrics()
 

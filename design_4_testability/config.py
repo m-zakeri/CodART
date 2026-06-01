@@ -12,9 +12,9 @@ __version__ = '0.1.2'
 __author__ = 'Sadegh Jafari, Morteza Zakeri'
 
 # BASE_DIR = 'benchmarks/SF110/projects/'
-BASE_DIR = 'C:/Users/98910/CodART/design_4_testability/resources/benchmarks/'
-UBD_DIR = 'C:/Users/98910/CodART/design_4_testability/resources/und_db/'
-D4T_LOG_DIR = 'C:/Users/98910/CodART/design_4_testability/resources/reports/'
+BASE_DIR = 'C:/Users/98910/Desktop/src/benchmark/'
+UBD_DIR = 'C:/Users/98910/Desktop/src/udb/'
+D4T_LOG_DIR = 'C:/Users/98910/Desktop/src/logs/'
 projects_info = dict()
 
 
@@ -23,9 +23,9 @@ SF110_projects = [f for f in os.listdir(BASE_DIR) if not os.path.isfile(os.path.
 
 for project_name in SF110_projects:
     projects_info[project_name] = dict()
-    java_project_address = f'{BASE_DIR}{project_name}/src/main/java'
+    java_project_address = f'{BASE_DIR}{project_name}'
     base_dirs = list()
-    base_dirs.append(f'{BASE_DIR}{project_name}/src/main/java/')
+    base_dirs.append(f'{BASE_DIR}{project_name}/')
     projects_info[project_name]['size'] = dir_total_size(java_project_address)
     projects_info[project_name]['path'] = java_project_address
     projects_info[project_name]['base_dirs'] = base_dirs
@@ -46,6 +46,7 @@ relationships_name = ['implements', 'extends', 'create', 'use_consult', 'use_def
 for i in range(16):
     test_class_diagram.add_node(i)
     test_class_diagram.nodes[i]['type'] = 'normal'
+    test_class_diagram.nodes[i]['name'] = f'Class-{i}'  # Assign meaningful names
 
 # extends path
 test_class_diagram.add_edge(1, 0)

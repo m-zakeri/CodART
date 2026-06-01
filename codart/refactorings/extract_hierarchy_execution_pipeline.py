@@ -164,7 +164,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument(
         '-p', '--path',
-        default=r"F:\my-refactoring\1",
+        default=r"C:\Users\98910\Desktop\all_example_for_type_checking\Video_Store_7\Video_Store_7",
         help='Path to project folder containing Java files'
     )
     args = parser.parse_args()

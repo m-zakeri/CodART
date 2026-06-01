@@ -1,0 +1,172 @@
+{
+    "umd.cs.shop-JSAllReduction-JSAllReduction": {
+        "index": 0,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSAllReduction.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSAxiom-JSAxiom": {
+        "index": 1,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSAxiom.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSEvaluate-JSEvaluate": {
+        "index": 2,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSEvaluate.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSJshop-JSJshop": {
+        "index": 3,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSJshop.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSJshopNode-JSJshopNode": {
+        "index": 4,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSJshopNode.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSJshopVars-JSJshopVars": {
+        "index": 5,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSJshopVars.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListAxioms-JSListAxioms": {
+        "index": 6,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListAxioms.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListConjuncts-JSListConjuncts": {
+        "index": 7,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListConjuncts.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListIfThenElse-JSListIfThenElse": {
+        "index": 8,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListIfThenElse.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListLogicalAtoms-JSListLogicalAtoms": {
+        "index": 9,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListLogicalAtoms.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListMethods-JSListMethods": {
+        "index": 10,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListMethods.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListOperators-JSListOperators": {
+        "index": 11,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListOperators.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListPairPlanTStateNodes-JSListPairPlanTStateNodes": {
+        "index": 12,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListPairPlanTStateNodes.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListPlanningProblem-JSListPlanningProblem": {
+        "index": 13,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListPlanningProblem.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSListSubstitution-JSListSubstitution": {
+        "index": 14,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSListSubstitution.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSMethod-JSMethod": {
+        "index": 15,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSMethod.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSOperator-JSOperator": {
+        "index": 16,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSOperator.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSPairIfThen-JSPairIfThen": {
+        "index": 17,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSPairIfThen.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSPairPlanTSListNodes-JSPairPlanTSListNodes": {
+        "index": 18,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSPairPlanTSListNodes.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSPairPlanTState-JSPairPlanTState": {
+        "index": 19,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSPairPlanTState.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSPairVarTerm-JSPairVarTerm": {
+        "index": 20,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSPairVarTerm.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSParserError-JSParserError": {
+        "index": 21,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSParserError.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSPlan-JSPlan": {
+        "index": 22,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSPlan.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSPlanningDomain-JSPlanningDomain": {
+        "index": 23,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSPlanningDomain.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSPlanningProblem-JSPlanningProblem": {
+        "index": 24,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSPlanningProblem.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSPredicateForm-JSPredicateForm": {
+        "index": 25,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSPredicateForm.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSReduction-JSReduction": {
+        "index": 26,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSReduction.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSState-JSState": {
+        "index": 27,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSState.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSSubstitution-JSSubstitution": {
+        "index": 28,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSSubstitution.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSTaskAtom-JSTaskAtom": {
+        "index": 29,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSTaskAtom.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSTasks-JSTasks": {
+        "index": 30,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSTasks.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSTerm-JSTerm": {
+        "index": 31,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSTerm.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSTState-JSTState": {
+        "index": 32,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSTState.java",
+        "type": "class"
+    },
+    "umd.cs.shop-JSUtil-JSUtil": {
+        "index": 33,
+        "path": "C:/Users/98910/Desktop/src/benchmark/85_shop/src/main/java/umd/cs/shop/JSUtil.java",
+        "type": "class"
+    }
+}

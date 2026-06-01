@@ -75,19 +75,59 @@ class ClassTypeListener(JavaParserLabeledListener):
     def enterPackageDeclaration(self, ctx: JavaParserLabeled.PackageDeclarationContext):
         self.__package = ctx.qualifiedName().getText()
 
+    # def enterClassDeclaration(self, ctx: JavaParserLabeled.ClassDeclarationContext):
+    #     self.__depth += 1
+    #     if self.__package is None:
+    #         self.__package = Path.get_default_package(self.base_dirs, self.file)
+    #     if self.__depth == 1:
+    #         self.current_class = self.__package + '-' + self.file_name + '-' + ctx.IDENTIFIER().getText()
+    #         type_declaration = ctx.parentCtx
+    #         _type = 'class'
+    #         if type_declaration.classOrInterfaceModifier() is not None:
+    #             if len(type_declaration.classOrInterfaceModifier()) == 1:
+    #                 if type_declaration.classOrInterfaceModifier()[0].getText() == 'abstract':
+    #                     _type = 'abstract class'
+    #
+    #         self.file_info[self.current_class] = {'type': _type}
+
     def enterClassDeclaration(self, ctx: JavaParserLabeled.ClassDeclarationContext):
         self.__depth += 1
+
         if self.__package is None:
             self.__package = Path.get_default_package(self.base_dirs, self.file)
-        if self.__depth == 1:
-            self.current_class = self.__package + '-' + self.file_name + '-' + ctx.IDENTIFIER().getText()
-            type_declaration = ctx.parentCtx
-            _type = 'class'
-            if type_declaration.classOrInterfaceModifier() is not None:
-                if len(type_declaration.classOrInterfaceModifier()) == 1:
-                    if type_declaration.classOrInterfaceModifier()[0].getText() == 'abstract':
-                        _type = 'abstract class'
 
+        if self.__depth == 1:
+            self.current_class = (
+                    self.__package + '-' +
+                    self.file_name + '-' +
+                    ctx.IDENTIFIER().getText()
+            )
+
+            # parent context may NOT be TypeDeclarationContext → must check type
+            type_declaration = ctx.parentCtx
+
+
+            # Only these contexts legitimately have classOrInterfaceModifier()
+            valid_parent_types = (
+                JavaParserLabeled.TypeDeclarationContext,
+                JavaParserLabeled.ClassDeclarationContext,
+                JavaParserLabeled.InterfaceDeclarationContext,
+            )
+
+            _type = 'class'
+
+            # Safety check: skip if parent is not a valid type declaration
+            if isinstance(type_declaration, valid_parent_types):
+
+                # Get modifiers ONLY if method exists
+                modifiers = getattr(type_declaration, "classOrInterfaceModifier", None)
+                if callable(modifiers):
+                    modifiers = modifiers()
+                    if modifiers and len(modifiers) == 1:
+                        if modifiers[0].getText() == 'abstract':
+                            _type = 'abstract class'
+
+            # Save result
             self.file_info[self.current_class] = {'type': _type}
 
     def exitClassDeclaration(self, ctx: JavaParserLabeled.ClassDeclarationContext):

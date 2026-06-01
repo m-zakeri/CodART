@@ -1,0 +1,2067 @@
+{
+    "fi-Injector-Injector": {
+        "index": 0,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/Injector.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.datagen-Main-Main": {
+        "index": 1,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/datagen/Main.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.datagen.generators-IntegerGenerator-IntegerGenerator": {
+        "index": 2,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/datagen/generators/IntegerGenerator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.intellij-JungTesting-JungTesting": {
+        "index": 3,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/intellij/JungTesting.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.intellij-ModelingForm-ModelingForm": {
+        "index": 4,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/intellij/ModelingForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.intellij-OBMAction-OBMAction": {
+        "index": 5,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/intellij/OBMAction.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.intellij-OBMApplicationComponent-OBMApplicationComponent": {
+        "index": 6,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/intellij/OBMApplicationComponent.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw-HibernateExporter-HibernateExporter": {
+        "index": 7,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/HibernateExporter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.blackboard-Blackboard-Blackboard": {
+        "index": 8,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/blackboard/Blackboard.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.blackboard-BlackboardActivator-BlackboardActivator": {
+        "index": 9,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/blackboard/BlackboardActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.blackboard-BlackboardImpl-BlackboardImpl": {
+        "index": 10,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/blackboard/BlackboardImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.blackboard-KnowledgeSourceListener-KnowledgeSourceListener": {
+        "index": 11,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/blackboard/KnowledgeSourceListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-BaseActivator-BaseActivator": {
+        "index": 12,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/BaseActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-BasePlugin-BasePlugin": {
+        "index": 13,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/BasePlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-BlackboardListener-BlackboardListener": {
+        "index": 14,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/BlackboardListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-Const-Const": {
+        "index": 15,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/Const.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-DataObject-DataObject": {
+        "index": 16,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/DataObject.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-DataType-DataType": {
+        "index": 17,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/DataType.java",
+        "type": "enum"
+    },
+    "fi.vtt.noen.mfw.bundle.common-EventType-EventType": {
+        "index": 18,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/EventType.java",
+        "type": "enum"
+    },
+    "fi.vtt.noen.mfw.bundle.common-KnowledgeSource-KnowledgeSource": {
+        "index": 19,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/KnowledgeSource.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.common-Logger-Logger": {
+        "index": 20,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/Logger.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-MFWRequestProcessFactoryFactory-MFWRequestProcessFactoryFactory": {
+        "index": 21,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/MFWRequestProcessFactoryFactory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-MFWXmlRpcFactoryFactory-MFWXmlRpcFactoryFactory": {
+        "index": 22,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/MFWXmlRpcFactoryFactory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-NewServiceListener-NewServiceListener": {
+        "index": 23,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/NewServiceListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-ProbeConfiguration-ProbeConfiguration": {
+        "index": 24,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/ProbeConfiguration.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.common-ValuePair-ValuePair": {
+        "index": 25,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/common/ValuePair.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.communication-CommunicationPlugin-CommunicationPlugin": {
+        "index": 26,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/communication/CommunicationPlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.communication-CommunicationPluginActivator-CommunicationPluginActivator": {
+        "index": 27,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/communication/CommunicationPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.measurement-MeasurementPluginActivator-MeasurementPluginActivator": {
+        "index": 28,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/measurement/MeasurementPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.measurement-MeasurementProvider-MeasurementProvider": {
+        "index": 29,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/measurement/MeasurementProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.measurement-MeasurementProviderListener-MeasurementProviderListener": {
+        "index": 30,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/measurement/MeasurementProviderListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.measurement-MeasurementProviderUser-MeasurementProviderUser": {
+        "index": 31,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/measurement/MeasurementProviderUser.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.measurement-MeasurementTask-MeasurementTask": {
+        "index": 32,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/measurement/MeasurementTask.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.measurement-MeasurementThreadFactory-MeasurementThreadFactory": {
+        "index": 33,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/measurement/MeasurementThreadFactory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.measurement-WatchDog-WatchDog": {
+        "index": 34,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/measurement/WatchDog.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.measurement-WatchedTask-WatchedTask": {
+        "index": 35,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/measurement/WatchedTask.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.xmlrpc-KeepAliveThread-KeepAliveThread": {
+        "index": 36,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/xmlrpc/KeepAliveThread.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.xmlrpc-PAXmlRpcPluginActivator-PAXmlRpcPluginActivator": {
+        "index": 37,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/xmlrpc/PAXmlRpcPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.xmlrpc-ProbeAgentConfig-ProbeAgentConfig": {
+        "index": 38,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/xmlrpc/ProbeAgentConfig.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.xmlrpc-ProbeAgentImpl-ProbeAgentImpl": {
+        "index": 39,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/xmlrpc/ProbeAgentImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.xmlrpc-RegistrationThread-RegistrationThread": {
+        "index": 40,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/xmlrpc/RegistrationThread.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.xmlrpc-SubscriptionChecker-SubscriptionChecker": {
+        "index": 41,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/xmlrpc/SubscriptionChecker.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.xmlrpc-XmlRpcProbeServer-XmlRpcProbeServer": {
+        "index": 42,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/xmlrpc/XmlRpcProbeServer.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.plugins.xmlrpc-XmlRpcServerClient-XmlRpcServerClient": {
+        "index": 43,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/plugins/xmlrpc/XmlRpcServerClient.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-BaseMeasure-BaseMeasure": {
+        "index": 44,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/BaseMeasure.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-BaseProbeAgent-BaseProbeAgent": {
+        "index": 45,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/BaseProbeAgent.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-BaseProbeAgentActivator-BaseProbeAgentActivator": {
+        "index": 46,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/BaseProbeAgentActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-MeasurementReport-MeasurementReport": {
+        "index": 47,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/MeasurementReport.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-MeasurementRequest-MeasurementRequest": {
+        "index": 48,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/MeasurementRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-MeasurementResponse-MeasurementResponse": {
+        "index": 49,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/MeasurementResponse.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-Probe-Probe": {
+        "index": 50,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/Probe.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-ProbeAgent-ProbeAgent": {
+        "index": 51,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/ProbeAgent.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-ProbeEvent-ProbeEvent": {
+        "index": 52,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/ProbeEvent.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-ProbeEventBus-ProbeEventBus": {
+        "index": 53,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/ProbeEventBus.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-ProbeInformation-ProbeInformation": {
+        "index": 54,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/ProbeInformation.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-ServerAgentListener-ServerAgentListener": {
+        "index": 55,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/ServerAgentListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-ServerAgentUser-ServerAgentUser": {
+        "index": 56,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/ServerAgentUser.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.probe.shared-UnsubscriptionRequest-UnsubscriptionRequest": {
+        "index": 57,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/probe/shared/UnsubscriptionRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.derivedmeasure-DMPlugin-DMPlugin": {
+        "index": 58,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/derivedmeasure/DMPlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.derivedmeasure-DMPluginActivator-DMPluginActivator": {
+        "index": 59,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/derivedmeasure/DMPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.derivedmeasure-DMProcessingException-DMProcessingException": {
+        "index": 60,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/derivedmeasure/DMProcessingException.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.derivedmeasure-DMProcessor-DMProcessor": {
+        "index": 61,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/derivedmeasure/DMProcessor.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.event-EventPlugin-EventPlugin": {
+        "index": 62,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/event/EventPlugin.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.event-EventPluginActivator-EventPluginActivator": {
+        "index": 63,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/event/EventPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.event-EventPluginImpl-EventPluginImpl": {
+        "index": 64,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/event/EventPluginImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.persistence-PersistencePlugin-PersistencePlugin": {
+        "index": 65,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/persistence/PersistencePlugin.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.persistence-PersistencePluginActivator-PersistencePluginActivator": {
+        "index": 66,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/persistence/PersistencePluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.persistence-PersistencePluginImpl-PersistencePluginImpl": {
+        "index": 67,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/persistence/PersistencePluginImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.persistence-PersistenceServiceListener-PersistenceServiceListener": {
+        "index": 68,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/persistence/PersistenceServiceListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.persistence-PersistenceUser-PersistenceUser": {
+        "index": 69,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/persistence/PersistenceUser.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.registry-BMRequest-BMRequest": {
+        "index": 70,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/registry/BMRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.registry-ISubscriptionRegistry-ISubscriptionRegistry": {
+        "index": 71,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/registry/ISubscriptionRegistry.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.registry-RegistryPlugin-RegistryPlugin": {
+        "index": 72,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/registry/RegistryPlugin.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.registry-RegistryPluginActivator-RegistryPluginActivator": {
+        "index": 73,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/registry/RegistryPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.registry-RegistryPluginImpl-RegistryPluginImpl": {
+        "index": 74,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/registry/RegistryPluginImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.registry-RegistryServiceListener-RegistryServiceListener": {
+        "index": 75,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/registry/RegistryServiceListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.registry-RegistryUser-RegistryUser": {
+        "index": 76,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/registry/RegistryUser.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.registry-SubscriptionRegistry-SubscriptionRegistry": {
+        "index": 77,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/registry/SubscriptionRegistry.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-ClientSubscriptionRegistry-ClientSubscriptionRegistry": {
+        "index": 78,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/ClientSubscriptionRegistry.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-HttpServiceTracker-HttpServiceTracker": {
+        "index": 79,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/HttpServiceTracker.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-IClientSubscriptionRegistry-IClientSubscriptionRegistry": {
+        "index": 80,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/IClientSubscriptionRegistry.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-JerseyApplication-JerseyApplication": {
+        "index": 81,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/JerseyApplication.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-RestActivator-RestActivator": {
+        "index": 82,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/RestActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-RestClient-RestClient": {
+        "index": 83,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/RestClient.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-RestClientEndpoint-RestClientEndpoint": {
+        "index": 84,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/RestClientEndpoint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-RestPlugin-RestPlugin": {
+        "index": 85,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/RestPlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest-TestClient-TestClient": {
+        "index": 86,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/TestClient.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-Availability-Availability": {
+        "index": 87,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/Availability.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-AvailabilityResource-AvailabilityResource": {
+        "index": 88,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/AvailabilityResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-BaseMeasure-BaseMeasure": {
+        "index": 89,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/BaseMeasure.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-BM-BM": {
+        "index": 90,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/BM.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-BMRequestResource-BMRequestResource": {
+        "index": 91,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/BMRequestResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-BMValue-BMValue": {
+        "index": 92,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/BMValue.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-BMValueResource-BMValueResource": {
+        "index": 93,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/BMValueResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-ClientRequest-ClientRequest": {
+        "index": 94,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/ClientRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-Event-Event": {
+        "index": 95,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/Event.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-FrameworkInfo-FrameworkInfo": {
+        "index": 96,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/FrameworkInfo.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-HistoryRequest-HistoryRequest": {
+        "index": 97,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/HistoryRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-MeasurementHistory-MeasurementHistory": {
+        "index": 98,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/MeasurementHistory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-MeasurementHistoryResource-MeasurementHistoryResource": {
+        "index": 99,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/MeasurementHistoryResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-MeasurementValue-MeasurementValue": {
+        "index": 100,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/MeasurementValue.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-Parameter-Parameter": {
+        "index": 101,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/Parameter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-Probe-Probe": {
+        "index": 102,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/Probe.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-ProbeConfiguration-ProbeConfiguration": {
+        "index": 103,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/ProbeConfiguration.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-ProbeConfigurationResource-ProbeConfigurationResource": {
+        "index": 104,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/ProbeConfigurationResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-ProbesInfo-ProbesInfo": {
+        "index": 105,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/ProbesInfo.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-ProbesResource-ProbesResource": {
+        "index": 106,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/ProbesResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-RegisterClientResource-RegisterClientResource": {
+        "index": 107,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/RegisterClientResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-RequestBaseMeasureResource-RequestBaseMeasureResource": {
+        "index": 108,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/RequestBaseMeasureResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-RequestFrameworkInfoResource-RequestFrameworkInfoResource": {
+        "index": 109,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/RequestFrameworkInfoResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-Session-Session": {
+        "index": 110,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/Session.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-ShutdownResource-ShutdownResource": {
+        "index": 111,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/ShutdownResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-SubscribeBaseMeasureResource-SubscribeBaseMeasureResource": {
+        "index": 112,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/SubscribeBaseMeasureResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-SubscriptionRequest-SubscriptionRequest": {
+        "index": 113,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/SubscriptionRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-SubscriptionResource-SubscriptionResource": {
+        "index": 114,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/SubscriptionResource.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.rest.resources-Target-Target": {
+        "index": 115,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/rest/resources/Target.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac-AvailabilityProvider-AvailabilityProvider": {
+        "index": 116,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/AvailabilityProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac-AvailabilityThreadFactory-AvailabilityThreadFactory": {
+        "index": 117,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/AvailabilityThreadFactory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac-IAvailabilityProvider-IAvailabilityProvider": {
+        "index": 118,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/IAvailabilityProvider.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac-SAC-SAC": {
+        "index": 119,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/SAC.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac-SACPlugin-SACPlugin": {
+        "index": 120,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/SACPlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac-SACPluginActivator-SACPluginActivator": {
+        "index": 121,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/SACPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-Availability-Availability": {
+        "index": 122,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/Availability.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-BM-BM": {
+        "index": 123,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/BM.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-BMResultRequest-BMResultRequest": {
+        "index": 124,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/BMResultRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-BMResultsRequest-BMResultsRequest": {
+        "index": 125,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/BMResultsRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-Device-Device": {
+        "index": 126,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/Device.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-GetAvailability-GetAvailability": {
+        "index": 127,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/GetAvailability.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-GetMFW-GetMFW": {
+        "index": 128,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/GetMFW.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-MFW-MFW": {
+        "index": 129,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/MFW.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-ObjectFactory-ObjectFactory": {
+        "index": 130,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/ObjectFactory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-OperationResult-OperationResult": {
+        "index": 131,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/OperationResult.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-Probe-Probe": {
+        "index": 132,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/Probe.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-ProbeParameter-ProbeParameter": {
+        "index": 133,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/ProbeParameter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-ProbeParameters-ProbeParameters": {
+        "index": 134,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/ProbeParameters.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-ProbeParametersRequest-ProbeParametersRequest": {
+        "index": 135,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/ProbeParametersRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-ProbeParameterValue-ProbeParameterValue": {
+        "index": 136,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/ProbeParameterValue.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-ProbeParameterValues-ProbeParameterValues": {
+        "index": 137,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/ProbeParameterValues.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-SACMFW-SACMFW": {
+        "index": 138,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/SACMFW.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-SACMFWImpl-SACMFWImpl": {
+        "index": 139,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/SACMFWImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.mfwservice-SACMFWService-SACMFWService": {
+        "index": 140,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/mfwservice/SACMFWService.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-Availability-Availability": {
+        "index": 141,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/Availability.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-BM-BM": {
+        "index": 142,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/BM.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-BMResult-BMResult": {
+        "index": 143,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/BMResult.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-BMResults-BMResults": {
+        "index": 144,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/BMResults.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-Device-Device": {
+        "index": 145,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/Device.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-GetSAC-GetSAC": {
+        "index": 146,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/GetSAC.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-IAvailability-IAvailability": {
+        "index": 147,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/IAvailability.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-MFWSAC-MFWSAC": {
+        "index": 148,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/MFWSAC.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-MFWSACService-MFWSACService": {
+        "index": 149,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/MFWSACService.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-ObjectFactory-ObjectFactory": {
+        "index": 150,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/ObjectFactory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-OperationResult-OperationResult": {
+        "index": 151,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/OperationResult.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-Probe-Probe": {
+        "index": 152,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/Probe.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-SAC-SAC": {
+        "index": 153,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/SAC.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.sac.sacclient-SACClient-SACClient": {
+        "index": 154,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/sac/sacclient/SACClient.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.tester-SACEmulatorActivator-SACEmulatorActivator": {
+        "index": 155,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/tester/SACEmulatorActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.tester-SACEmulatorPlugin-SACEmulatorPlugin": {
+        "index": 156,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/tester/SACEmulatorPlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.update-StateInformation-StateInformation": {
+        "index": 157,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/update/StateInformation.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.update-UpdatePlugin-UpdatePlugin": {
+        "index": 158,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/update/UpdatePlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.update-UpdatePluginActivator-UpdatePluginActivator": {
+        "index": 159,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/update/UpdatePluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui-HttpServiceListener-HttpServiceListener": {
+        "index": 160,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/HttpServiceListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui-WebUIPlugin-WebUIPlugin": {
+        "index": 161,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/WebUIPlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui-WebUIPluginActivator-WebUIPluginActivator": {
+        "index": 162,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/WebUIPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui-WebUISession-WebUISession": {
+        "index": 163,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/WebUISession.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui-WebUIWicketApplication-WebUIWicketApplication": {
+        "index": 164,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/WebUIWicketApplication.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui-WebUIWicketFilter-WebUIWicketFilter": {
+        "index": 165,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/WebUIWicketFilter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-AvailabilityPage-AvailabilityPage": {
+        "index": 166,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/AvailabilityPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-AvailabilityStorage-AvailabilityStorage": {
+        "index": 167,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/AvailabilityStorage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-BMComparator-BMComparator": {
+        "index": 168,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/BMComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-BMDesc-BMDesc": {
+        "index": 169,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/BMDesc.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-BMListDataProvider-BMListDataProvider": {
+        "index": 170,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/BMListDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-DetachableBMModel-DetachableBMModel": {
+        "index": 171,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/DetachableBMModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-DetachableDeviceModel-DetachableDeviceModel": {
+        "index": 172,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/DetachableDeviceModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-DetachableProbeModel-DetachableProbeModel": {
+        "index": 173,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/DetachableProbeModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-DeviceComparator-DeviceComparator": {
+        "index": 174,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/DeviceComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-DeviceDesc-DeviceDesc": {
+        "index": 175,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/DeviceDesc.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-DeviceListDataProvider-DeviceListDataProvider": {
+        "index": 176,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/DeviceListDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-ProbeComparator-ProbeComparator": {
+        "index": 177,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/ProbeComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-ProbeDesc-ProbeDesc": {
+        "index": 178,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/ProbeDesc.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.availabilitypage-ProbeListDataProvider-ProbeListDataProvider": {
+        "index": 179,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/availabilitypage/ProbeListDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmlistpage-BMListDataProvider-BMListDataProvider": {
+        "index": 180,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmlistpage/BMListDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmlistpage-BMListItem-BMListItem": {
+        "index": 181,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmlistpage/BMListItem.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmlistpage-BMListPage-BMListPage": {
+        "index": 182,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmlistpage/BMListPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmlistpage-DetachableBMModel-DetachableBMModel": {
+        "index": 183,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmlistpage/DetachableBMModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmreportspage-ActionPanel-ActionPanel": {
+        "index": 184,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmreportspage/ActionPanel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmreportspage-BMReportDataProvider-BMReportDataProvider": {
+        "index": 185,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmreportspage/BMReportDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmreportspage-BMReportsPage-BMReportsPage": {
+        "index": 186,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmreportspage/BMReportsPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmreportspage-BMReportsStorage-BMReportsStorage": {
+        "index": 187,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmreportspage/BMReportsStorage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmreportspage-DetachableBMReportModel-DetachableBMReportModel": {
+        "index": 188,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmreportspage/DetachableBMReportModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmreportspage-IBMReportsStorage-IBMReportsStorage": {
+        "index": 189,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmreportspage/IBMReportsStorage.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmreportspage-ValueComparator-ValueComparator": {
+        "index": 190,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmreportspage/ValueComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmresultspage-BMResult-BMResult": {
+        "index": 191,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmresultspage/BMResult.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmresultspage-BMResultDataProvider-BMResultDataProvider": {
+        "index": 192,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmresultspage/BMResultDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmresultspage-BMResultsPage-BMResultsPage": {
+        "index": 193,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmresultspage/BMResultsPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmresultspage-BMResultsStorage-BMResultsStorage": {
+        "index": 194,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmresultspage/BMResultsStorage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmresultspage-DetachableBMResultModel-DetachableBMResultModel": {
+        "index": 195,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmresultspage/DetachableBMResultModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmresultspage-IBMResultsStorage-IBMResultsStorage": {
+        "index": 196,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmresultspage/IBMResultsStorage.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.bmresultspage-ValueComparator-ValueComparator": {
+        "index": 197,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/bmresultspage/ValueComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-ActionPanel-ActionPanel": {
+        "index": 198,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/ActionPanel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-AttachBMForm-AttachBMForm": {
+        "index": 199,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/AttachBMForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-BMComparator-BMComparator": {
+        "index": 200,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/BMComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DerivedMeasuresPage-DerivedMeasuresPage": {
+        "index": 201,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DerivedMeasuresPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DetachableDMModel-DetachableDMModel": {
+        "index": 202,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DetachableDMModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DetachableDMValueModel-DetachableDMValueModel": {
+        "index": 203,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DetachableDMValueModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DMComparator-DMComparator": {
+        "index": 204,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DMComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DMInformationDataProvider-DMInformationDataProvider": {
+        "index": 205,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DMInformationDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DMListDataProvider-DMListDataProvider": {
+        "index": 206,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DMListDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DMMonitorPlugin-DMMonitorPlugin": {
+        "index": 207,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DMMonitorPlugin.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DMValueComparator-DMValueComparator": {
+        "index": 208,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DMValueComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-DMValueListDataProvider-DMValueListDataProvider": {
+        "index": 209,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/DMValueListDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-NewDMForm-NewDMForm": {
+        "index": 210,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/NewDMForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.derivedmeasurepage-ScriptForm-ScriptForm": {
+        "index": 211,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/derivedmeasurepage/ScriptForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.eventlistpage-DetachableEventModel-DetachableEventModel": {
+        "index": 212,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/eventlistpage/DetachableEventModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.eventlistpage-EventComparator-EventComparator": {
+        "index": 213,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/eventlistpage/EventComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.eventlistpage-EventHistoryDataProvider-EventHistoryDataProvider": {
+        "index": 214,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/eventlistpage/EventHistoryDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.eventlistpage-EventListPage-EventListPage": {
+        "index": 215,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/eventlistpage/EventListPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.frameset-BodyFrame-BodyFrame": {
+        "index": 216,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/frameset/BodyFrame.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.frameset-FrameTarget-FrameTarget": {
+        "index": 217,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/frameset/FrameTarget.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.frameset-Home-Home": {
+        "index": 218,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/frameset/Home.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.frameset-LeftFrame-LeftFrame": {
+        "index": 219,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/frameset/LeftFrame.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.frameset-TopFrame-TopFrame": {
+        "index": 220,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/frameset/TopFrame.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.historypage-DetachableValueModel-DetachableValueModel": {
+        "index": 221,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/historypage/DetachableValueModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.historypage-HistoryPage-HistoryPage": {
+        "index": 222,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/historypage/HistoryPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.historypage-MeasurementHistoryDataProvider-MeasurementHistoryDataProvider": {
+        "index": 223,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/historypage/MeasurementHistoryDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.historypage-ValueComparator-ValueComparator": {
+        "index": 224,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/historypage/ValueComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-Availability-Availability": {
+        "index": 225,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/Availability.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-BM-BM": {
+        "index": 226,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/BM.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-BMResultRequest-BMResultRequest": {
+        "index": 227,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/BMResultRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-BMResultsRequest-BMResultsRequest": {
+        "index": 228,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/BMResultsRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-Device-Device": {
+        "index": 229,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/Device.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-GetAvailability-GetAvailability": {
+        "index": 230,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/GetAvailability.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-GetMFW-GetMFW": {
+        "index": 231,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/GetMFW.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-MFW-MFW": {
+        "index": 232,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/MFW.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-MFWClient-MFWClient": {
+        "index": 233,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/MFWClient.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-ObjectFactory-ObjectFactory": {
+        "index": 234,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/ObjectFactory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-OperationResult-OperationResult": {
+        "index": 235,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/OperationResult.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-Probe-Probe": {
+        "index": 236,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/Probe.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-ProbeParameter-ProbeParameter": {
+        "index": 237,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/ProbeParameter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-ProbeParameters-ProbeParameters": {
+        "index": 238,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/ProbeParameters.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-ProbeParametersRequest-ProbeParametersRequest": {
+        "index": 239,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/ProbeParametersRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-ProbeParameterValue-ProbeParameterValue": {
+        "index": 240,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/ProbeParameterValue.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-ProbeParameterValues-ProbeParameterValues": {
+        "index": 241,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/ProbeParameterValues.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-SACMFW-SACMFW": {
+        "index": 242,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/SACMFW.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwclient-SACMFWService-SACMFWService": {
+        "index": 243,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwclient/SACMFWService.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.mfwinformationpage-MFWInformationPage-MFWInformationPage": {
+        "index": 244,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/mfwinformationpage/MFWInformationPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-ActionPanel-ActionPanel": {
+        "index": 245,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/ActionPanel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-DetachableProbeModel-DetachableProbeModel": {
+        "index": 246,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/DetachableProbeModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-DetachableValuePairModel-DetachableValuePairModel": {
+        "index": 247,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/DetachableValuePairModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-ProbeComparator-ProbeComparator": {
+        "index": 248,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/ProbeComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-ProbeInformationDataProvider-ProbeInformationDataProvider": {
+        "index": 249,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/ProbeInformationDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-ProbeListDataProvider-ProbeListDataProvider": {
+        "index": 250,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/ProbeListDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-ProbeListItem-ProbeListItem": {
+        "index": 251,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/ProbeListItem.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-ProbeListPage-ProbeListPage": {
+        "index": 252,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/ProbeListPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-ValuePairComparator-ValuePairComparator": {
+        "index": 253,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/ValuePairComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probelistpage-WicketValuePair-WicketValuePair": {
+        "index": 254,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probelistpage/WicketValuePair.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probeparameterpage-DetachableParameterModel-DetachableParameterModel": {
+        "index": 255,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probeparameterpage/DetachableParameterModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probeparameterpage-GetParametersForm-GetParametersForm": {
+        "index": 256,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probeparameterpage/GetParametersForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probeparameterpage-ParameterComparator-ParameterComparator": {
+        "index": 257,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probeparameterpage/ParameterComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probeparameterpage-ParameterListDataProvider-ParameterListDataProvider": {
+        "index": 258,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probeparameterpage/ParameterListDataProvider.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probeparameterpage-ProbeDesc-ProbeDesc": {
+        "index": 259,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probeparameterpage/ProbeDesc.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probeparameterpage-ProbeParameterPage-ProbeParameterPage": {
+        "index": 260,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probeparameterpage/ProbeParameterPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.probeparameterpage-SetParameterForm-SetParameterForm": {
+        "index": 261,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/probeparameterpage/SetParameterForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-Availability-Availability": {
+        "index": 262,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/Availability.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-BM-BM": {
+        "index": 263,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/BM.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-BMResult-BMResult": {
+        "index": 264,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/BMResult.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-BMResults-BMResults": {
+        "index": 265,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/BMResults.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-Device-Device": {
+        "index": 266,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/Device.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-GetSAC-GetSAC": {
+        "index": 267,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/GetSAC.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-MFWSAC-MFWSAC": {
+        "index": 268,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/MFWSAC.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-MFWSACImpl-MFWSACImpl": {
+        "index": 269,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/MFWSACImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-MFWSACService-MFWSACService": {
+        "index": 270,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/MFWSACService.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-ObjectFactory-ObjectFactory": {
+        "index": 271,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/ObjectFactory.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-OperationResult-OperationResult": {
+        "index": 272,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/OperationResult.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-Probe-Probe": {
+        "index": 273,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/Probe.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.sacservice-SAC-SAC": {
+        "index": 274,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/sacservice/SAC.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.subscribetobmpage-SubscribeToBMForm-SubscribeToBMForm": {
+        "index": 275,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/subscribetobmpage/SubscribeToBMForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.subscribetobmpage-SubscribeToBMPage-SubscribeToBMPage": {
+        "index": 276,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/subscribetobmpage/SubscribeToBMPage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.subscribetobmpage-UnsubscribeToBMForm-UnsubscribeToBMForm": {
+        "index": 277,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/subscribetobmpage/UnsubscribeToBMForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.updatepage-UpdatePage-UpdatePage": {
+        "index": 278,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/updatepage/UpdatePage.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.webui.updatepage-UploadForm-UploadForm": {
+        "index": 279,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/webui/updatepage/UploadForm.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-MfwXmlRpcServlet-MfwXmlRpcServlet": {
+        "index": 280,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/MfwXmlRpcServlet.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-ProbeAgentListener-ProbeAgentListener": {
+        "index": 281,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/ProbeAgentListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-SAXmlRpcPluginActivator-SAXmlRpcPluginActivator": {
+        "index": 282,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/SAXmlRpcPluginActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-ServerAgentImpl-ServerAgentImpl": {
+        "index": 283,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/ServerAgentImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-ServerPlugin-ServerPlugin": {
+        "index": 284,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/ServerPlugin.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-ServerPluginImpl-ServerPluginImpl": {
+        "index": 285,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/ServerPluginImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-ServerServiceListener-ServerServiceListener": {
+        "index": 286,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/ServerServiceListener.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-ServerUser-ServerUser": {
+        "index": 287,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/ServerUser.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-XmlRpcProbeClient-XmlRpcProbeClient": {
+        "index": 288,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/XmlRpcProbeClient.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.plugins.xmlrpc-XmlRpcServerServer-XmlRpcServerServer": {
+        "index": 289,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/plugins/xmlrpc/XmlRpcServerServer.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared-ServerAgent-ServerAgent": {
+        "index": 290,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/ServerAgent.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-BMDescription-BMDescription": {
+        "index": 291,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/BMDescription.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-BMReport-BMReport": {
+        "index": 292,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/BMReport.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-DMDefinition-DMDefinition": {
+        "index": 293,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/DMDefinition.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-DMValue-DMValue": {
+        "index": 294,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/DMValue.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-MeasurementSubscription-MeasurementSubscription": {
+        "index": 295,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/MeasurementSubscription.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-ProbeDescription-ProbeDescription": {
+        "index": 296,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/ProbeDescription.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-ProbeDisabled-ProbeDisabled": {
+        "index": 297,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/ProbeDisabled.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-ProbeRegistered-ProbeRegistered": {
+        "index": 298,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/ProbeRegistered.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-ServerEvent-ServerEvent": {
+        "index": 299,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/ServerEvent.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-TargetDescription-TargetDescription": {
+        "index": 300,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/TargetDescription.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.bundle.server.shared.datamodel-Value-Value": {
+        "index": 301,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/bundle/server/shared/datamodel/Value.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.configurabletester-ConfigurableTestProbeActivator-ConfigurableTestProbeActivator": {
+        "index": 302,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/configurabletester/ConfigurableTestProbeActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.configurabletester-ConfigurableTestProbeAgent-ConfigurableTestProbeAgent": {
+        "index": 303,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/configurabletester/ConfigurableTestProbeAgent.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.custom-CoreConfigurationHandler-CoreConfigurationHandler": {
+        "index": 304,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/custom/CoreConfigurationHandler.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.custom-CustomCore-CustomCore": {
+        "index": 305,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/custom/CustomCore.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.custom-CustomProbeActivator-CustomProbeActivator": {
+        "index": 306,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/custom/CustomProbeActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.custom-CustomProbeFacade-CustomProbeFacade": {
+        "index": 307,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/custom/CustomProbeFacade.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.http-BaseMeasureFilter-BaseMeasureFilter": {
+        "index": 308,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/http/BaseMeasureFilter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.http-HTTPProbeAgent-HTTPProbeAgent": {
+        "index": 309,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/http/HTTPProbeAgent.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.http-HttpProbeAgentActivator-HttpProbeAgentActivator": {
+        "index": 310,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/http/HttpProbeAgentActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.http-HttpServiceTracker-HttpServiceTracker": {
+        "index": 311,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/http/HttpServiceTracker.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.ssh-SSHProbeAgent-SSHProbeAgent": {
+        "index": 312,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/ssh/SSHProbeAgent.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.ssh-SSHProbeAgentActivator-SSHProbeAgentActivator": {
+        "index": 313,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/ssh/SSHProbeAgentActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbe-TestProbe": {
+        "index": 314,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbe.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbe1-TestProbe1": {
+        "index": 315,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbe1.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbe1v2-TestProbe1v2": {
+        "index": 316,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbe1v2.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbe2-TestProbe2": {
+        "index": 317,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbe2.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbe3-TestProbe3": {
+        "index": 318,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbe3.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbe4-TestProbe4": {
+        "index": 319,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbe4.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbeActivator-TestProbeActivator": {
+        "index": 320,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbeActivator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbeWithCompareMode-TestProbeWithCompareMode": {
+        "index": 321,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbeWithCompareMode.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.probes.tester-TestProbeWithErrors-TestProbeWithErrors": {
+        "index": 322,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/probes/tester/TestProbeWithErrors.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.updater-BundleUpdater-BundleUpdater": {
+        "index": 323,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/updater/BundleUpdater.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.mfw.updater-BundleUpdaterImpl-BundleUpdaterImpl": {
+        "index": 324,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/updater/BundleUpdaterImpl.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.mfw.updater-UpdateRequest-UpdateRequest": {
+        "index": 325,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/mfw/updater/UpdateRequest.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen-Main-Main": {
+        "index": 326,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/Main.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen-StringUtils-StringUtils": {
+        "index": 327,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/StringUtils.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model-Const-Const": {
+        "index": 328,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/Const.java",
+        "type": "interface"
+    },
+    "fi.vtt.noen.testgen.model.daikon-DaikonModel-DaikonModel": {
+        "index": 329,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/DaikonModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon-DaikonModelElement-DaikonModelElement": {
+        "index": 330,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/DaikonModelElement.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon-DaikonState-DaikonState": {
+        "index": 331,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/DaikonState.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon-DaikonTransition-DaikonTransition": {
+        "index": 332,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/DaikonTransition.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-AlwaysInArrayConstraint-AlwaysInArrayConstraint": {
+        "index": 333,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/AlwaysInArrayConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-ArrayContentsConstraint-ArrayContentsConstraint": {
+        "index": 334,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/ArrayContentsConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-ArrayElementsConstraint-ArrayElementsConstraint": {
+        "index": 335,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/ArrayElementsConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-ConstantSizeConstraint-ConstantSizeConstraint": {
+        "index": 336,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/ConstantSizeConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-ConstraintWithAddition-ConstraintWithAddition": {
+        "index": 337,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/ConstraintWithAddition.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-DaikonConstraint-DaikonConstraint": {
+        "index": 338,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/DaikonConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-EqualsConstraint-EqualsConstraint": {
+        "index": 339,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/EqualsConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-GreaterConstraint-GreaterConstraint": {
+        "index": 340,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/GreaterConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-GreaterOrEqualConstraint-GreaterOrEqualConstraint": {
+        "index": 341,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/GreaterOrEqualConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-LesserConstraint-LesserConstraint": {
+        "index": 342,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/LesserConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-LesserOrEqualConstraint-LesserOrEqualConstraint": {
+        "index": 343,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/LesserOrEqualConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-NonEqualConstraint-NonEqualConstraint": {
+        "index": 344,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/NonEqualConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-OneOfConstraint-OneOfConstraint": {
+        "index": 345,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/OneOfConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-ReferenceValue-ReferenceValue": {
+        "index": 346,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/ReferenceValue.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.daikon.constraints-SizeOfConstraint-SizeOfConstraint": {
+        "index": 347,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/daikon/constraints/SizeOfConstraint.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.efsm-EFSMGenerator-EFSMGenerator": {
+        "index": 348,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/efsm/EFSMGenerator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.efsm-ImportClassComparator-ImportClassComparator": {
+        "index": 349,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/efsm/ImportClassComparator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.efsm-MockGenerator-MockGenerator": {
+        "index": 350,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/efsm/MockGenerator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.efsm-StubGenerator-StubGenerator": {
+        "index": 351,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/efsm/StubGenerator.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.fsm-FSMModel-FSMModel": {
+        "index": 352,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/fsm/FSMModel.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.fsm-FSMState-FSMState": {
+        "index": 353,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/fsm/FSMState.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.fsm-FSMTransition-FSMTransition": {
+        "index": 354,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/fsm/FSMTransition.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-Attribute-Attribute": {
+        "index": 355,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/Attribute.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-CollectionAttribute-CollectionAttribute": {
+        "index": 356,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/CollectionAttribute.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-Event-Event": {
+        "index": 357,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/Event.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-GuardAnalyser-GuardAnalyser": {
+        "index": 358,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/GuardAnalyser.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-Invariant-Invariant": {
+        "index": 359,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/Invariant.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-InvariantAlwaysIn-InvariantAlwaysIn": {
+        "index": 360,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/InvariantAlwaysIn.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-InvariantLargerThan-InvariantLargerThan": {
+        "index": 361,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/InvariantLargerThan.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-InvariantType-InvariantType": {
+        "index": 362,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/InvariantType.java",
+        "type": "enum"
+    },
+    "fi.vtt.noen.testgen.model.invariants-InvariantValueRange-InvariantValueRange": {
+        "index": 363,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/InvariantValueRange.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.model.invariants-StringAttribute-StringAttribute": {
+        "index": 364,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/model/invariants/StringAttribute.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations-Configuration-Configuration": {
+        "index": 365,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/Configuration.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations-Trace-Trace": {
+        "index": 366,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/Trace.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.data-ArrayAttribute-ArrayAttribute": {
+        "index": 367,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/data/ArrayAttribute.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.data-Event-Event": {
+        "index": 368,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/data/Event.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.data-EventAttribute-EventAttribute": {
+        "index": 369,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/data/EventAttribute.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.data-ProgramRun-ProgramRun": {
+        "index": 370,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/data/ProgramRun.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.data-ProgramRunSuite-ProgramRunSuite": {
+        "index": 371,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/data/ProgramRunSuite.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.formatter-BasicFormatter-BasicFormatter": {
+        "index": 372,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/formatter/BasicFormatter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.formatter-DaikonFormatter-DaikonFormatter": {
+        "index": 373,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/formatter/DaikonFormatter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.formatter-NoenFormatter-NoenFormatter": {
+        "index": 374,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/formatter/NoenFormatter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.observations.formatter-PromFormatter-PromFormatter": {
+        "index": 375,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/observations/formatter/PromFormatter.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.parser-DaikonParser-DaikonParser": {
+        "index": 376,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/parser/DaikonParser.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.parser-InterfaceParser-InterfaceParser": {
+        "index": 377,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/parser/InterfaceParser.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.parser-NoenParser-NoenParser": {
+        "index": 378,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/parser/NoenParser.java",
+        "type": "class"
+    },
+    "fi.vtt.noen.testgen.parser-PromParser-PromParser": {
+        "index": 379,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/noen/testgen/parser/PromParser.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.api.probe-BaseProbe-BaseProbe": {
+        "index": 380,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/api/probe/BaseProbe.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.api.probe-BooleanProbe-BooleanProbe": {
+        "index": 381,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/api/probe/BooleanProbe.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.api.probe-ByteProbe-ByteProbe": {
+        "index": 382,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/api/probe/ByteProbe.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.api.probe-IntProbe-IntProbe": {
+        "index": 383,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/api/probe/IntProbe.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.api.probe-PF-PF": {
+        "index": 384,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/api/probe/PF.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.api.probe-PFTest-PFTest": {
+        "index": 385,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/api/probe/PFTest.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.api.probe-TextProbe-TextProbe": {
+        "index": 386,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/api/probe/TextProbe.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol-Configuration-Configuration": {
+        "index": 387,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/Configuration.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol-IO-IO": {
+        "index": 388,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/IO.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-BaseBuilder-BaseBuilder": {
+        "index": 389,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/BaseBuilder.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-InputBuilder-InputBuilder": {
+        "index": 390,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/InputBuilder.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-IOutputBuilder-IOutputBuilder": {
+        "index": 391,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/IOutputBuilder.java",
+        "type": "interface"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-IOutputTypeBuilder-IOutputTypeBuilder": {
+        "index": 392,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/IOutputTypeBuilder.java",
+        "type": "interface"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-OutputBuilder-OutputBuilder": {
+        "index": 393,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/OutputBuilder.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-OutputType-OutputType": {
+        "index": 394,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/OutputType.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-OutputTypeBuilder-OutputTypeBuilder": {
+        "index": 395,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/OutputTypeBuilder.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-Precision-Precision": {
+        "index": 396,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/Precision.java",
+        "type": "class"
+    },
+    "fi.vtt.probeframework.javaclient.protocol.messages-StartBuilder-StartBuilder": {
+        "index": 397,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/fi/vtt/probeframework/javaclient/protocol/messages/StartBuilder.java",
+        "type": "class"
+    },
+    "sf.noen.server.model-StartupMessage-StartupMessage": {
+        "index": 398,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/server/model/StartupMessage.java",
+        "type": "class"
+    },
+    "sf.noen.server.parser-BinaryParser-BinaryParser": {
+        "index": 399,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/server/parser/BinaryParser.java",
+        "type": "class"
+    },
+    "sf.noen.server.parser-StartupParser-StartupParser": {
+        "index": 400,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/server/parser/StartupParser.java",
+        "type": "class"
+    },
+    "sf.noen.webui.model-Configuration-Configuration": {
+        "index": 401,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/model/Configuration.java",
+        "type": "class"
+    },
+    "sf.noen.webui.model-Update-Update": {
+        "index": 402,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/model/Update.java",
+        "type": "class"
+    },
+    "sf.noen.webui.model-UpdateStatus-UpdateStatus": {
+        "index": 403,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/model/UpdateStatus.java",
+        "type": "class"
+    },
+    "sf.noen.webui.model-UpdateType-UpdateType": {
+        "index": 404,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/model/UpdateType.java",
+        "type": "enum"
+    },
+    "sf.noen.webui.server-JUnitRunner-JUnitRunner": {
+        "index": 405,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/server/JUnitRunner.java",
+        "type": "class"
+    },
+    "sf.noen.webui.server-Tester-Tester": {
+        "index": 406,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/server/Tester.java",
+        "type": "class"
+    },
+    "sf.noen.webui.wicket-NoenSession-NoenSession": {
+        "index": 407,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/wicket/NoenSession.java",
+        "type": "class"
+    },
+    "sf.noen.webui.wicket-NoenWebPage-NoenWebPage": {
+        "index": 408,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/wicket/NoenWebPage.java",
+        "type": "class"
+    },
+    "sf.noen.webui.wicket-ReportPage-ReportPage": {
+        "index": 409,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/wicket/ReportPage.java",
+        "type": "class"
+    },
+    "sf.noen.webui.wicket-StartPage-StartPage": {
+        "index": 410,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/wicket/StartPage.java",
+        "type": "class"
+    },
+    "sf.noen.webui.wicket-URLForm-URLForm": {
+        "index": 411,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/wicket/URLForm.java",
+        "type": "class"
+    },
+    "sf.noen.webui.wicket-WicketApplication-WicketApplication": {
+        "index": 412,
+        "path": "C:/Users/98910/Desktop/src/benchmark/61_noen/src/main/java/sf/noen/webui/wicket/WicketApplication.java",
+        "type": "class"
+    }
+}
