@@ -164,4 +164,7 @@ dmypy.json
 cython_debug/
 
 .idea
-**/.gradle/
+**/.gradle/codart/metrics/sklearn_models7/RFR1_DS7.joblib
+codart/metrics/sklearn_models7/VR1_DS7.joblib
+codart/metrics/data_model/VR1_DS5.joblib
+codart/metrics/sklearn_models7/RFR1_DS5.joblib
